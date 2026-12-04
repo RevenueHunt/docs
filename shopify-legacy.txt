@@ -886,21 +886,21 @@ description: "RevenueHunt is now Built for Shopify with modern drag-and-drop qui
 
 # RevenueHunt is now Built for Shopify
 
-We’re thrilled to introduce the Built for Shopify version of our RevenueHunt app! 
+The RevenueHunt app now has a Built for Shopify version.
 
 <div class="videoWrapper">
 <iframe src="https://www.youtube.com/embed/MeWGbfCLnEw?si=ZXy4Q8tWkmwv5WRI" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 
-This new version has been completely reimagined from the ground up to offer a seamless, modern experience tailored for Shopify merchants.
+This version is a complete rebuild, made to give Shopify merchants a seamless, modern experience.
 
 ![shopifyv2_vid2](/images/shopifyv2_vid2.gif)
 
-In this guide, we’ll walk you through everything you need to know about transitioning from the Legacy app to our Built for Shopify app, including the switching process, key differences between versions, and how to provide feedback to help us refine the app even further. Let’s get started!
+This guide covers the move from the legacy app to the Built for Shopify version. It lists the key differences between the two versions, shows you how to switch, and tells you where to report a problem.
 
 !!! info "What is Built for Shopify?"
 
-    Built for Shopify is Shopify’s highest standard for app development. BFS apps are:
+    Built for Shopify is Shopify's highest standard for app development. BFS apps are:
 
     - Natively optimized for Shopify
 
@@ -908,7 +908,7 @@ In this guide, we’ll walk you through everything you need to know about transi
 
     - Seamlessly integrated with Shopify admin
 
-    By switching to our BFS version of our RevenueHunt app, you’re upgrading to an app that performs better, works more intuitively, and is future-ready.
+    When you switch to the Built for Shopify version of the RevenueHunt app, you upgrade to an app that performs better, works more intuitively, and is future-ready.
 
 ## Key feature improvements
 
@@ -920,16 +920,16 @@ In this guide, we’ll walk you through everything you need to know about transi
 | Recommend Products & Variants  | ✅                       | ✅                        |
 | Recommend Collections           | ❌                       | ✅ 👈                      |
 | Fixed Recommendations           | ❌                       | ✅ 👈                      |
-| Large Product Catalog Support   | ❌ (Limited to 5K)       | ✅ 👈                      |
+| Large Product Catalog Support   | ❌ (about 5K products, selective sync above that) | ✅ 👈 |
 | Shopify Markets Support         | ❌                       | ✅ 👈                      |
 | Add Product to Cart             | ✅                       | ✅                        |
 | Send Result Emails              | ✅                       | ✅                        |
 
-**Shopify Markets Support 🌍** - The BFS version now integrates with Shopify Markets, allowing multilingual and multi-currency quizzes. Merchants can create separate quizzes for different languages and automatically assign quizzes to the right market based on visitor location.
+**Shopify Markets Support 🌍** - The BFS version now integrates with Shopify Markets, allowing multilingual and multi-currency quizzes. You can create separate quizzes for different languages and assign each quiz to a market, so customers see the quiz for their market.
 
-![shopify markets support](https://docs.revenuehunt.com/images/manual_shopifyV2_appsettings_markets_showall.png){width="500"}
+![shopify markets support](/images/manual_shopifyV2_appsettings_markets_showall.png){width="500"}
 
-**Flexible Recommendation System** - You now have full control with Fixed and Dynamic Recommendations. Dynamic: Tailored based on responses. Fixed: Manually chosen, static for all users. By Slot: Combine both approaches for even greater control.
+**Flexible Recommendation System** - You now have full control with Fixed and Dynamic Recommendations. Dynamic: Tailored based on responses. Fixed: Manually chosen, the same for every customer. By Slot: Combine both approaches for even greater control.
 
 **Recommend Entire Collections** - Now you can suggest whole collections instead of just individual products. Perfect for bundles, seasonal lines, or product types. Keeps content fresh with automatic collection updates.
 
@@ -948,9 +948,9 @@ In this guide, we’ll walk you through everything you need to know about transi
 
 **Powerful Design System 🎨** - With the new Shopify-like Block Editor, you can add/reorder blocks for questions, results, product slots, HTML, etc. Customize typography, colors, buttons, layout, no code needed. This lets you create stunning quizzes that truly match your brand.
 
-**New Drag-and-Drop Conditional Logic 👆🏼** - Design complex branching paths with ease using our visual interface for jump/skip logic. Intuitive system similar to Shopify's theme editor. Perfect for personalized journeys and advanced quiz flows.
+**New Drag-and-Drop Conditional Logic 👆🏼** - Design complex branching paths with ease using the visual interface for jump/skip logic. Intuitive system similar to Shopify's theme editor. Perfect for personalized journeys and advanced quiz flows.
 
-![new drag and drop conditional logic](https://docs.revenuehunt.com/images/manual_shopifyV2_quizbuilder_quizbuilder_conditionallogic.png)
+![new drag and drop conditional logic](/images/manual_shopifyV2_quizbuilder_quizbuilder_conditionallogic.png)
 
 ### Integrations
 
@@ -962,11 +962,13 @@ In this guide, we’ll walk you through everything you need to know about transi
 | Google Analytics 4 (GA4)      | ✅         | ✅                        |
 | Meta (Facebook) Pixel         | ✅         | ✅                        |
 | Klaviyo Integration           | ✅         | ✅                        |
-| Mailchimp Integration         | ✅         | ❌ (Coming Soon)          |
-| ActiveCampaign Integration    | ✅         | ❌ (Coming Soon)          |
-| HubSpot Integration           | ✅         | ❌ (Coming Soon)          |
+| Mailchimp Integration         | ✅         | ✅                        |
+| ActiveCampaign Integration    | ✅         | ❌ (use Zapier or Webhooks) |
+| HubSpot Integration           | ✅         | ✅                        |
 | Omnisend Integration          | ✅         | ✅                        |
 | Webhooks Support              | ✅         | ✅          |
+
+The Built for Shopify version does not connect to ActiveCampaign directly yet. See [How to Send Leads to ActiveCampaign](/how-to-guides/send-leads-to-activecampaign/) for the Zapier, Webhooks and CSV routes.
 
 ## Switch between Legacy and Built for Shopify versions
 
@@ -982,25 +984,36 @@ In this guide, we’ll walk you through everything you need to know about transi
 
 !!! info
 
-    You don’t need to rebuild anything from scratch: **you can import an existing Legacy quiz into the Built for Shopify app with the `Migrate from Legacy App` option**, which copies over your questions, choices, results pages, logic, and design. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/) for the steps and the few settings that need a manual follow-up. You can also switch between the Legacy and Built for Shopify versions at any time.
+    You do not need to rebuild anything from scratch: **you can import an existing Legacy quiz into the Built for Shopify app with the `Migrate from Legacy App` option**, which copies over your questions, choices, results pages, logic, and design. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/) for the steps and the few settings that need a manual follow-up. You can also switch between the Legacy and Built for Shopify versions at any time.
 
-1. Navigate to our [Shopify App Store listing](https://apps.shopify.com/product-recommendation-quiz-revenuehunt) and click on “Add app”.
-2. Grant permissions to connect our app to your Shopify.
-3. In your Shopify dashboard, go to “Apps” and click on the **RevenueHunt** to open it.
-4. From the right-hand side Shopify App menu, select `Switch to Built for Shopify`. 
+1. **Open the [Shopify App Store listing](https://apps.shopify.com/product-recommendation-quiz-revenuehunt) and click `Add app`.**
+
+2. **Grant the permissions that connect the app to your store.**
+
+3. **In your Shopify admin, go to `Apps` and open `RevenueHunt Product Quiz Maker`.**
+
+4. **Select `Switch to Built for Shopify` in the Shopify side menu.**
 
     ![how to switch from Legacy to BFS](/images/switch-to-bfs.png)
 
-5. Confirm app access and permissions. 
-6. From the `Built for Shopify` version, you can easily switch back to the legacy version of the app following the same steps.
-7. If you find that you prefer the Legacy app, you can easily [switch back through the same settings](/reference/dashboard/#switch-to-legacy). We will continue to maintain it for years to come.
+5. **Confirm the app access and permissions.**
 
-!!! info "Support"
+!!! info "Already using the legacy app?"
+
+    The app is already installed, so start at step 3.
+
+!!! tip "Going back to the legacy version"
+
+    Select `Switch to legacy app` in the Shopify side menu. Your progress is saved in both versions, and RevenueHunt continues to maintain the legacy app.
+
+    See [Switch to legacy](/reference/dashboard/#switch-to-legacy).
+
+!!! tip "Support"
 
     If you have problems or notice missing features, [report them to the RevenueHunt support team](/how-to-guides/contact-customer-support/).
 
 ---
-This article explains what is the new Built for Shopify version of the RevenueHunt app and how to switch between the Legacy and Built for Shopify versions of the RevenueHunt app.
+This article explains what the Built for Shopify version of the RevenueHunt app is, and how to switch between the legacy and Built for Shopify versions.
 
 
 
