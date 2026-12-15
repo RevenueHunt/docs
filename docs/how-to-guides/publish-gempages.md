@@ -32,7 +32,7 @@ GemPages builds landing pages and product pages, and a RevenueHunt quiz can sit 
         | `Inline Quiz` | Sits in the page itself. See [how to embed an inline quiz on your store](/how-to-guides/publish-quiz-inline/) |
         | `Auto Popup Quiz` | Opens on its own after a delay. See [how to set up automatic popups](/how-to-guides/publish-quiz-automatic-popup/) |
         | `Link Popup Quiz` | Opens when a link or a button is clicked. See [how to set up a quiz link popup on your store](/how-to-guides/publish-quiz-link/) |
-        | `Chat Button Quiz` | Opens from a floating chat-style button. See [how to add a quiz popup via a chat-like button on your store](/how-to-guides/publish-quiz-chat-button/) |
+        | `Quiz Button` | Opens from a floating chat-style button. See [how to add a quiz popup via a chat-like button on your store](/how-to-guides/publish-quiz-chat-button/) |
 
         ![Adding a RevenueHunt app block in the Shopify theme editor](/images/gempages_themeeditor_addappblock.jpg)
 

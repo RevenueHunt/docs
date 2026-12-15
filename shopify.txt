@@ -990,13 +990,13 @@ The Built for Shopify version does not connect to ActiveCampaign directly yet. S
 
 !!! info
 
-    You do not need to rebuild anything from scratch: **you can import an existing Legacy quiz into the Built for Shopify app with the `Migrate from Legacy App` option**, which copies over your questions, choices, results pages, logic, and design. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/) for the steps and the few settings that need a manual follow-up. You can also switch between the Legacy and Built for Shopify versions at any time.
+    You do not need to rebuild anything from scratch: **you can import an existing Legacy quiz into the Built for Shopify app with the `Migrate from legacy` option**, which copies over your questions, choices, results pages, logic, and design. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/) for the steps and the few settings that need a manual follow-up. You can also switch between the Legacy and Built for Shopify versions at any time.
 
 1. **Open the [Shopify App Store listing](https://apps.shopify.com/product-recommendation-quiz-revenuehunt) and click `Add app`.**
 
 2. **Grant the permissions that connect the app to your store.**
 
-3. **In your Shopify admin, go to `Apps` and open `RevenueHunt Product Quiz Maker`.**
+3. **In your Shopify admin, go to `Apps` and open `RH: Product Quiz Builder`.**
 
 4. **Select `Switch to Built for Shopify` in the Shopify side menu.**
 
@@ -2105,7 +2105,8 @@ During your trial period, you can test them while on the Free plan. After the tr
 | **Pricing** | | | | | |
 | Monthly fee | $0 | $39 | $99 | $199 | $299 |
 This table shows that Shopify's plan structure is primarily about response volume limits rather than feature restrictions, with advanced features unlocked once you move to any paid plan.
-- Every day, our billing system calculates the responses captured during the **past 30 days (rolling)**. Your plan is based on usage in retrospect. (See [When do my plan responses reset?](#when-do-my-plan-responses-reset).)
+- The app counts the responses captured during the **past 30 days (rolling)**. The window is exact: it runs back 30 days from the current moment, not from the start of a day. Your plan is based on usage in retrospect. (See [When do my plan responses reset?](#when-do-my-plan-responses-reset).)
+- A store on an active free trial is never marked as over its plan.
 - If your quizzes receive more responses than your plan allows in the past 30 days, the app will prompt you to **upgrade to a higher plan**. Conversely, if your usage decreases, you can **downgrade to a lower plan**.
 - We offer **flexible upgrades** and charge only for the proportional days you've been on each plan each month.
 - If you need to **temporarily upgrade for a marketing campaign**, you can downgrade later if your usage decreases.
@@ -7453,7 +7454,7 @@ This version follows Shopify Markets. A quiz assigned to a market shows the pric
 3. **Find the market and pick its default quiz from the dropdown.**
     ![Choosing the default quiz for a market](/images/manual_shopifyV2_appsettings_markets_pickquiz.png)
     The quiz then shows its prices in that market's currency.
-4. **Set how the price reads, in the `Currency` field.** Type `{{amount}} EUR` or `${{amount}}`, whichever suits the market.
+4. **Set how the price reads, in the `Currency format` field.** Type `{{amount}} EUR` or `${{amount}}`, whichever suits the market.
     ![Currency format field in the Shopify Markets tab](/images/manual_shopifyV2_appsettings_markets_showall.png)
 !!! tip "A full walkthrough"
     [Assign Quizzes to Shopify Markets and Languages](/tutorials/shopify-markets/) covers markets, languages and currency together.
@@ -7698,7 +7699,7 @@ This article explains how to copy a quiz from one store to another, and what hap
 !!! warning "Install the app on both stores first"
     The quiz can only arrive somewhere the app is already running. See [how to install the app](/how-to-guides/install-app/).
 !!! info "Moving a quiz between versions is a different job"
-    To bring a quiz from the legacy app into the Built for Shopify version on the same store, use [Migrate from Legacy App](/how-to-guides/migrate-shopify-legacy-quiz/) instead.
+    To bring a quiz from the legacy app into the Built for Shopify version on the same store, use [Migrate from legacy](/how-to-guides/migrate-shopify-legacy-quiz/) instead.
 1. **Go to [Quiz settings > General](/reference/quiz-builder/quiz-settings/) in the store you are copying from.**
 2. **Find `Export quiz to another store` and click `Copy quiz code`.** This produces a piece of JSON holding the whole quiz. It does not expire, but it captures the quiz as it is at that moment.
     ![Export Quiz Step](/images/manual_shopifyV2_quizbuilder_quizsettings.png)
@@ -8121,7 +8122,7 @@ This article explains how to read a single quiz response in the RevenueHunt app,
 <div style="position: relative; padding-bottom: 56.34837355718783%; height: 0;"><iframe src="https://www.youtube.com/embed/uI9BYR37xE0?si=GSIjUwiBie6TwF1u&amp;start=15" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
 1. **Open the [Responses](/reference/quiz-builder/metrics/#responses) tab in your dashboard.** It holds the last 100 responses.
     ![Responses tab in the quiz builder](/images/manual_shopifyV2_quizbuilder_openresponses.png)
-2. **Click `View` on a response to open it.** The left-hand menu lists them by date and time.
+2. **Click `...` on a response, then click `View response`.** The list is ordered by date and time.
     ![The response list, ordered by date](/images/manual_shopifyV2_quizbuilder_responses.png)
     ![A single quiz response opened](/images/manual_shopifyV2_quizbuilder_responses_sample1.png)
 !!! warning "Test responses drop off the list"
@@ -8130,11 +8131,24 @@ You can download every response from the past 90 days as a `.CSV file`.
 1. **Open the [Responses](/reference/quiz-builder/metrics/#responses) tab in your dashboard.**
 2. **Click `Export CSV`.**
     ![Response list with the Export CSV button](/images/manual_shopifyV2_quizbuilder_responses.png)
-3. **Pick the email address to send the file to, in the popup that opens.**
+3. **Pick the email address to send the file to, in the `Export CSV` popup that opens.**
     ![Choosing the email address for the CSV export](/images/manual_shopifyV2_quizbuilder_responses_exportCSV.png)
     !!! note "Security"
         For security reasons, exports can only be sent to your shop's contact email or pre-authorized email addresses. [Contact support](/how-to-guides/contact-customer-support/) to add additional authorized emails.
-4. **Open the file from the email when it arrives.**
+4. **Click `Customize columns` to change the columns of the file.** This step is optional.
+    ![The Customize columns list in the Export CSV popup](/images/manual_shopifyV2_quizbuilder_responses_exportCSV_customizecolumns.png)
+    - Type a new name in the `Column name` field to rename a column. Leave the field empty to use the default name.
+    - Drag a row to change the order of the columns.
+    - Click `Save columns` to keep your changes. They are saved to this quiz.
+    - Click `Reset to defaults` to undo every change.
+5. **Click `Export CSV`.**
+6. **Open the file from the email when it arrives.**
+!!! info "What the file contains"
+    Each column is named after the heading of its question. The newest response is in the first row.
+    A file that is still over 10 MB after it is zipped does not arrive as an attachment. The email holds a download link, and the link works for 24 hours.
+!!! warning "The layout of the file changed in December 2026"
+    The column names, the column order and the quote marks around values are different from earlier exports. If a spreadsheet or an automation reads the file, check it against a new export.
+    To keep the earlier column names, click `Use legacy column names` under `Customize columns`.
 
 
 
@@ -8687,10 +8701,12 @@ This article explains how to install the RevenueHunt app on each platform, and h
 The Built for Shopify version is the current app, and it installs from the Shopify App Store.
 1. **Open the [Shopify App Store listing](https://apps.shopify.com/product-recommendation-quiz-revenuehunt) and click `Add app`.**
 2. **Grant the permissions that connect the app to your store.**
-3. **In your Shopify admin, go to `Apps` and open `RevenueHunt Product Quiz Maker`.**
+3. **In your Shopify admin, go to `Apps` and open `RH: Product Quiz Builder`.**
 4. **Confirm the app access and permissions.**
 5. **Check that the app opens on its [Dashboard](/reference/dashboard/).** That is where your quizzes are listed.
 Work through the [Success Checklist](/reference/dashboard/#success-checklist) next, to build and publish your first quiz.
+!!! info "If Shopify asks you to approve new permissions"
+    After an app update in December 2026, Shopify shows every store that has the app one approval screen. The app asks for three more permissions: online store pages, navigation and app proxy. Approve them to keep using the app. This applies to the legacy version too.
 !!! tip "Going back to the legacy version"
     Select `Switch to legacy app` in the Shopify side menu. Your progress is saved in both versions, so nothing is lost either way.
     See [Switch to legacy](/reference/dashboard/#switch-to-legacy).
@@ -8751,6 +8767,9 @@ The Built for Shopify version has GA4 event tracking built in. Turn it on in the
 4. **Click `Save`.**
 5. **Take the quiz, then open `Realtime` in GA4 and check the quiz events arrive.**
 The quiz connects to the GA4 tracking code already on your website, so there is no Measurement ID to enter. Reports other than `Realtime` can take up to 72 hours to fill in.
+!!! info "Events need the customer's consent"
+    The quiz sends events to GA4 only after the customer accepts marketing cookies. The customer must also allow the sale of their data, and a browser that sends a Global Privacy Control signal blocks the events.
+    Anything the customer did in the quiz before they consented is not sent later. Expect fewer events than quiz responses in markets where customers often decline cookies. Orders are still attributed to the quiz in the app's own analytics.
 ![Quiz events in Google Analytics](/images/how_to_shopifyv2_events.png)
 | Trigger | Event name | Event parameters |
 |---|---|---|
@@ -8955,6 +8974,9 @@ This article explains how to connect the Meta Pixel to your quiz, and which even
     ![Quiz events arriving in the Meta Events Manager](https://loom.com/i/da1d0cdd420341698d56384c34496a99?workflows_screenshot=true)
     If they do, the Pixel is connected.
 9. **Review the custom events before you use them in an ad.** See [Review custom events](#review-custom-events).
+!!! info "Events need the customer's consent"
+    The quiz sends events to your Meta Pixel only after the customer accepts marketing cookies. The customer must also allow the sale of their data, and a browser that sends a Global Privacy Control signal blocks the events.
+    Anything the customer did in the quiz before they consented is not sent later. Expect fewer events than quiz responses in markets where customers often decline cookies. Orders are still attributed to the quiz in the app's own analytics.
 The built-in integration sends the events listed on this page. To send an event of your own, write it in the `Custom JS` section of the results page or of a question.
 !!! warning "The callbacks do not exist in this version"
     `prqQuizCallback` belongs to the five older versions, not to Built for Shopify. Use `window.quiz` and the `quiz` context object here. See [how to add JavaScript to the quiz](/how-to-guides/add-javascript/).
@@ -9007,6 +9029,9 @@ RevenueHunt makes the connection for you. The first two steps get your store rea
 2. **Publish the quiz on a page of its own.** Pixel tracking works best that way. See [how to embed an inline quiz on your store](/how-to-guides/publish-quiz-inline/#embed-an-inline-quiz-on-a-dedicated-landing-page).
 3. **[Contact customer support](/how-to-guides/contact-customer-support/) and ask for your TikTok Pixel to be connected to the quiz.**
 4. **Once support confirms the connection, take the quiz and check the events reach TikTok Ads Manager.**
+!!! info "Events need the customer's consent"
+    The quiz sends events to your TikTok Pixel only after the customer accepts marketing cookies. The customer must also allow the sale of their data, and a browser that sends a Global Privacy Control signal blocks the events.
+    Anything the customer did in the quiz before they consented is not sent later. Expect fewer events than quiz responses in markets where customers often decline cookies. Orders are still attributed to the quiz in the app's own analytics.
 
 
 
@@ -9076,10 +9101,10 @@ This article explains how to import a legacy Shopify quiz into the Built for Sho
 !!! info "Before you start"
     - The Built for Shopify version has to be installed and active. See [how to install the app](/how-to-guides/install-app/).
     - Your legacy quizzes are left alone. The import makes a copy, and nothing is removed from the legacy app.
-1. **Open `RevenueHunt Product Quiz Maker` in your Shopify admin.**
+1. **Open `RH: Product Quiz Builder` in your Shopify admin.**
 2. **On the Dashboard, click `Create new quiz`.**
-3. **Select `Migrate from Legacy App` from the menu that opens.**
-    ![The Create new quiz menu, showing Migrate from Legacy App](/images/manual_shopifyV2_dashboard_createquiz_migratefromlegacyapp_menu.png)
+3. **Select `Migrate from legacy` from the menu that opens.**
+    ![The Create new quiz menu, showing Migrate from legacy](/images/manual_shopifyV2_dashboard_createquiz_migratefromlegacyapp_menu.png)
 4. **Find your quiz in the list and read its row.** Each row carries the quiz name, how many questions and results pages it holds, and when it was last edited. A green tick marks what will migrate, and a yellow notice marks anything that will not.
     ![The migration dialog, listing legacy quizzes with their status](/images/manual_shopifyV2_dashboard_createquiz_migratefromlegacyapp_dialog.png)
 5. **Click `Import Now` beside it.**
@@ -9321,7 +9346,7 @@ A quiz reaches a GemPages page through the `Shopify App` element, which opens th
     | `Inline Quiz` | Sits in the page itself. See [how to embed an inline quiz on your store](/how-to-guides/publish-quiz-inline/) |
     | `Auto Popup Quiz` | Opens on its own after a delay. See [how to set up automatic popups](/how-to-guides/publish-quiz-automatic-popup/) |
     | `Link Popup Quiz` | Opens when a link or a button is clicked. See [how to set up a quiz link popup on your store](/how-to-guides/publish-quiz-link/) |
-    | `Chat Button Quiz` | Opens from a floating chat-style button. See [how to add a quiz popup via a chat-like button on your store](/how-to-guides/publish-quiz-chat-button/) |
+    | `Quiz Button` | Opens from a floating chat-style button. See [how to add a quiz popup via a chat-like button on your store](/how-to-guides/publish-quiz-chat-button/) |
     ![Adding a RevenueHunt app block in the Shopify theme editor](/images/gempages_themeeditor_addappblock.jpg)
 6. **Click `Save` in the Shopify theme editor.**
 7. **Back in GemPages, open your page and click `Save`, then `Publish`.** GemPages marks the page as needing a republish, because the change was made in the theme editor.
@@ -9389,6 +9414,8 @@ An automatic popup opens the quiz on its own, a few seconds after the customer a
 
     Automatic popups are intrusive, which is why once per session is the default.
 
+    In the `💎Built for Shopify` version, a customer who has finished the quiz does not get the automatic popup again in that browser. This applies even when `Save quiz progress` is off, and when the quiz ends in a redirect.
+
 !!! note "Before you start"
 
     You need a quiz built in the RevenueHunt app, and access to your theme editor. Editing theme source code can break a storefront, so bring in a developer if a step is beyond you.
@@ -9422,19 +9449,20 @@ This article explains how to open a quiz as an automatic popup, where to run it,
     A quiz built in the Built for Shopify version needs an app embed or an app section, and both are Online Store 2.0 features. A Shopify 1.0 theme supports neither.
     Upgrade to an Online Store 2.0 theme to use them.
 1. **In your Shopify admin, go to `Online Store > Themes` and click `Customize` on your live theme.**
-2. **With the home page template open, click `Add section`, open the `Apps` tab, and add `Auto Popup Quiz (Block)`.**
-    ![Adding the Auto Popup Quiz (Block) section from the Apps tab](/images/how_to_shopifyv2_publish_automatic_popup_on_specific_page_embed.png)
+2. **With the home page template open, click `Add section`, open the `Apps` tab, and add `Auto Popup Quiz`.**
+    ![Adding the Auto Popup Quiz section from the Apps tab](/images/how_to_shopifyv2_publish_automatic_popup_on_specific_page_embed.png)
 3. **Set up the popup.**
     ![The automatic popup settings in the theme editor](/images/manual_shopifyV2_quizbuilder_share_publish_automatic_options.png)
     | Setting | What it does |
     |---|---|
-    | `Popup Delay` | How many seconds to wait before the popup opens |
+    | `Popup delay (in seconds)` | How many seconds to wait before the popup opens |
     | `Popup width (% of screen)` and `Popup height (% of screen)` | The size of the popup, as a percentage of the screen |
     | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
     | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
     | `Popup z-index` | Which other elements the popup sits in front of |
+    | `Popup close button color` | The color of the button that closes the popup |
     | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
-    | `Trigger Popup on Exit Intent` | Opens the popup when the customer moves to leave the page |
+    | `Trigger popup on exit intent` | Opens the popup when the customer moves to leave the page |
 4. **Click `Save`.**
 5. **Open your store in a private browsing window and wait for the popup.** A popup shows once per session, so a fresh window is the only way to see it again.
 !!! note "Which quiz opens"
@@ -9448,19 +9476,20 @@ This article explains how to open a quiz as an automatic popup, where to run it,
 1. **In your Shopify admin, go to `Online Store > Pages` and click `Add page`.** Name it, for example `Automatic Popup Page`, set it to `Visible`, and save.
 2. **Go to `Online Store > Themes` and click `Customize`.**
 3. **Open the page template menu and click `+ Create a new template`.** Give it a name you will remember, such as `Automatic Quiz Popup`.
-4. **In that template, click `Add section`, open the `Apps` tab, and add `Auto Popup Quiz (Block)`.**
-    ![Adding the Auto Popup Quiz (Block) section from the Apps tab](/images/how_to_shopifyv2_publish_automatic_popup_on_specific_page_embed.png)
+4. **In that template, click `Add section`, open the `Apps` tab, and add `Auto Popup Quiz`.**
+    ![Adding the Auto Popup Quiz section from the Apps tab](/images/how_to_shopifyv2_publish_automatic_popup_on_specific_page_embed.png)
 5. **Set up the popup.**
     ![The automatic popup settings in the theme editor](/images/manual_shopifyV2_quizbuilder_share_publish_automatic_options.png)
     | Setting | What it does |
     |---|---|
-    | `Popup Delay` | How many seconds to wait before the popup opens |
+    | `Popup delay (in seconds)` | How many seconds to wait before the popup opens |
     | `Popup width (% of screen)` and `Popup height (% of screen)` | The size of the popup, as a percentage of the screen |
     | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
     | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
     | `Popup z-index` | Which other elements the popup sits in front of |
+    | `Popup close button color` | The color of the button that closes the popup |
     | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
-    | `Trigger Popup on Exit Intent` | Opens the popup when the customer moves to leave the page |
+    | `Trigger popup on exit intent` | Opens the popup when the customer moves to leave the page |
 6. **Click `Save`.**
 7. **Go back to `Online Store > Pages`, open your page, and set `Page Template` to the template you built.**
     ![Assigning the new template to the page](/images/how_to_shopifyv2_publish_automatic_popup_on_specific_page_template.png)
@@ -9481,13 +9510,14 @@ This article explains how to open a quiz as an automatic popup, where to run it,
     ![The automatic popup settings in the theme editor](/images/manual_shopifyV2_quizbuilder_share_publish_automatic_options.png)
     | Setting | What it does |
     |---|---|
-    | `Popup Delay` | How many seconds to wait before the popup opens |
+    | `Popup delay (in seconds)` | How many seconds to wait before the popup opens |
     | `Popup width (% of screen)` and `Popup height (% of screen)` | The size of the popup, as a percentage of the screen |
     | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
     | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
     | `Popup z-index` | Which other elements the popup sits in front of |
+    | `Popup close button color` | The color of the button that closes the popup |
     | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
-    | `Trigger Popup on Exit Intent` | Opens the popup when the customer moves to leave the page |
+    | `Trigger popup on exit intent` | Opens the popup when the customer moves to leave the page |
 4. **Click `Save`.**
 5. **Open your store in a private browsing window and wait for the popup.** A popup shows once per session, so a fresh window is the only way to see it again.
 The popup now runs on every page that uses this theme.
@@ -9508,7 +9538,7 @@ Exit intent opens the popup when the customer moves the cursor towards the tab o
 1. **In your Shopify admin, go to `Online Store > Themes` and click `Customize` on your live theme.**
 2. **Open `App embeds` and turn on `Automatic Popup Quiz`.**
     ![The App embeds list, with Automatic Popup Quiz turned on](/images/manual_shopifyV2_quizbuilder_share_publish_onlinestore_automatic.png)
-3. **Turn `Trigger Popup on Exit Intent` on, and adjust the width and height if you need to.**
+3. **Turn `Trigger popup on exit intent` on, and adjust the width and height if you need to.**
     ![The exit intent toggle in the automatic popup settings](/images/manual_shopifyV2_quizbuilder_share_publish_automatic_options.png)
 4. **Click `Save`.**
 5. **Open your store, then move the cursor up towards the tab bar.** The popup should open.
@@ -9570,23 +9600,25 @@ This article explains how to add a chat button that opens your quiz. It also cov
     A quiz built in the Built for Shopify version needs an app embed or an app section, and both are Online Store 2.0 features. A Shopify 1.0 theme supports neither.
     Upgrade to an Online Store 2.0 theme to use them.
 1. **In your Shopify admin, go to `Online Store > Themes` and click `Customize` on your live theme.**
-2. **With the home page template open, click `Add section`, open the `Apps` tab, and add `Chat Button Quiz`.**
-    ![Adding the Chat Button Quiz section from the Apps tab](/images/manual_shopifyv2_pagelevel_chat_add.png)
+2. **With the home page template open, click `Add section`, open the `Apps` tab, and add `Quiz Button`.**
+    ![Adding the Quiz Button section from the Apps tab](/images/manual_shopifyv2_pagelevel_chat_add.png)
 3. **Set up the button.**
-    ![The Chat Button Quiz settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
+    ![The Quiz Button settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
     | Setting | What it does |
     |---|---|
-    | `Chat button color` | The color of the button itself |
+    | `Quiz button color` | The color of the button itself |
     | `Chat icon color` | The color of the icon inside it |
     | `Chat position` | Which corner the button sits in |
-    | `Hide after quiz completion` | Takes the button away once the customer reaches the results page |
+    | `Hide after quiz completion` | Takes the button away once the customer has finished the quiz. This includes a quiz that ends in a redirect, and a quiz with `Save quiz progress` off |
     | `Show notification dot` | Puts a small red dot on the icon |
     | `Greeting message` | The line shown beside the icon. Leave it empty to hide it |
+    | `Quiz button z-index` | Which other elements the button sits in front of |
     | `Popup width (% of screen)` | How wide the quiz opens |
     | `Popup height (% of screen)` | How tall the quiz opens |
     | `Mobile popup width (% of screen)` | How wide the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
     | `Mobile popup height (% of screen)` | How tall the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
-    | `Popup z-index` | Which other elements the quiz sits in front of |
+    | `Quiz popup z-index` | Which other elements the quiz sits in front of |
+    | `Popup close button color` | The color of the button that closes the popup |
     | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
 4. **Click `Save`.**
 5. **Open your store and click the chat button.** The quiz should open in a popup.
@@ -9599,23 +9631,25 @@ This article explains how to add a chat button that opens your quiz. It also cov
     A quiz built in the Built for Shopify version needs an app embed or an app section, and both are Online Store 2.0 features. A Shopify 1.0 theme supports neither.
     Upgrade to an Online Store 2.0 theme to use them.
 1. **In your Shopify admin, go to `Online Store > Themes` and click `Customize` on your live theme.**
-2. **Open `App embeds` and turn on `Chat Button Quiz`.** Leave `Chat Button Quiz (Legacy)` off. That one serves quizzes from the legacy app.
-    ![The App embeds list, with Chat Button Quiz turned on](/images/manual_shopifyV2_quizbuilder_share_publish_onlinestore_chat.png)
+2. **Open `App embeds` and turn on `Quiz Button`.** Leave `Chat Button Quiz (Legacy)` off. That one serves quizzes from the legacy app.
+    ![The App embeds list, with Quiz Button turned on](/images/manual_shopifyV2_quizbuilder_share_publish_onlinestore_chat.png)
 3. **Set up the button.**
-    ![The Chat Button Quiz settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
+    ![The Quiz Button settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
     | Setting | What it does |
     |---|---|
-    | `Chat button color` | The color of the button itself |
+    | `Quiz button color` | The color of the button itself |
     | `Chat icon color` | The color of the icon inside it |
     | `Chat position` | Which corner the button sits in |
-    | `Hide after quiz completion` | Takes the button away once the customer reaches the results page |
+    | `Hide after quiz completion` | Takes the button away once the customer has finished the quiz. This includes a quiz that ends in a redirect, and a quiz with `Save quiz progress` off |
     | `Show notification dot` | Puts a small red dot on the icon |
     | `Greeting message` | The line shown beside the icon. Leave it empty to hide it |
+    | `Quiz button z-index` | Which other elements the button sits in front of |
     | `Popup width (% of screen)` | How wide the quiz opens |
     | `Popup height (% of screen)` | How tall the quiz opens |
     | `Mobile popup width (% of screen)` | How wide the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
     | `Mobile popup height (% of screen)` | How tall the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
-    | `Popup z-index` | Which other elements the quiz sits in front of |
+    | `Quiz popup z-index` | Which other elements the quiz sits in front of |
+    | `Popup close button color` | The color of the button that closes the popup |
     | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
 4. **Click `Save`.**
 5. **Open your store and click the chat button.** The quiz should open in a popup.
@@ -9630,24 +9664,26 @@ The button now runs on every page that uses this theme.
     Upgrade to an Online Store 2.0 theme to use them.
 1. **In your Shopify admin, go to `Online Store > Themes` and click `Customize`.**
 2. **Open the page template menu and pick the template you want the button on, or create a new one.**
-3. **Click `Add section`, open the `Apps` tab, and add `Chat Button Quiz`.**
-    ![Adding the Chat Button Quiz section from the Apps tab](/images/manual_shopifyv2_pagelevel_chat_add.png)
-    ![The Chat Button Quiz section added to a template](/images/manual_shopifyv2_pagelevel_chat_added.png)
+3. **Click `Add section`, open the `Apps` tab, and add `Quiz Button`.**
+    ![Adding the Quiz Button section from the Apps tab](/images/manual_shopifyv2_pagelevel_chat_add.png)
+    ![The Quiz Button section added to a template](/images/manual_shopifyv2_pagelevel_chat_added.png)
 4. **Set up the button.**
-    ![The Chat Button Quiz settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
+    ![The Quiz Button settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
     | Setting | What it does |
     |---|---|
-    | `Chat button color` | The color of the button itself |
+    | `Quiz button color` | The color of the button itself |
     | `Chat icon color` | The color of the icon inside it |
     | `Chat position` | Which corner the button sits in |
-    | `Hide after quiz completion` | Takes the button away once the customer reaches the results page |
+    | `Hide after quiz completion` | Takes the button away once the customer has finished the quiz. This includes a quiz that ends in a redirect, and a quiz with `Save quiz progress` off |
     | `Show notification dot` | Puts a small red dot on the icon |
     | `Greeting message` | The line shown beside the icon. Leave it empty to hide it |
+    | `Quiz button z-index` | Which other elements the button sits in front of |
     | `Popup width (% of screen)` | How wide the quiz opens |
     | `Popup height (% of screen)` | How tall the quiz opens |
     | `Mobile popup width (% of screen)` | How wide the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
     | `Mobile popup height (% of screen)` | How tall the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
-    | `Popup z-index` | Which other elements the quiz sits in front of |
+    | `Quiz popup z-index` | Which other elements the quiz sits in front of |
+    | `Popup close button color` | The color of the button that closes the popup |
     | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
 5. **Click `Save`.** The button now shows on every page using this template.
 6. **Apply the template to your page.** In `Online Store > Pages`, open the page, or click `Add page` to make one. Set its template to the one you just built, set the visibility to `Visible`, and save.
@@ -9656,8 +9692,8 @@ The button now runs on every page that uses this theme.
     Your default quiz opens, unless you name another one.
     With [Shopify Markets](/reference/app-settings/#shopify-markets) set up, the default quiz for that market opens instead.
     To open a particular quiz, set the `Quiz ID`. See [Open a specific quiz](#open-a-specific-quiz).
-A chat button opens your default quiz. To open another one, put its ID in the `Quiz ID (optional)` field of the `Chat Button Quiz` settings in the theme editor.
-![The Quiz ID field in the Chat Button Quiz settings](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
+A chat button opens your default quiz. To open another one, put its ID in the `Quiz ID (optional)` field of the `Quiz Button` settings in the theme editor.
+![The Quiz ID field in the Quiz Button settings](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
 !!! info "Finding the Quiz ID"
     In the [Dashboard](/reference/dashboard/), click the `...` beside the quiz and select `Copy Quiz ID`. The ID is case-sensitive.
 !!! note "Shopify Markets"
@@ -9666,9 +9702,9 @@ A chat button opens your default quiz. To open another one, put its ID in the `Q
     A quiz built in the Built for Shopify version needs an app embed or an app section, and both are Online Store 2.0 features. A Shopify 1.0 theme supports neither.
     Upgrade to an Online Store 2.0 theme to use them.
 This error means the button is being served by the embed for the other version of the app.
-1. **Go to `Online Store > Themes > Customize > App embeds` and check which chat embed is on.** For a quiz built here, `Chat Button Quiz` is the right one.
+1. **Go to `Online Store > Themes > Customize > App embeds` and check which chat embed is on.** For a quiz built here, `Quiz Button` is the right one.
     ![The two chat button embeds in the App embeds list](/images/how_to_publish_shipifyV2_V1publisherrorchatpopup.png)
-2. **Turn `Chat Button Quiz (Legacy)` off and turn `Chat Button Quiz` on.** The legacy embed serves quizzes from the legacy app, so it cannot find a quiz built in this version.
+2. **Turn `Chat Button Quiz (Legacy)` off and turn `Quiz Button` on.** The legacy embed serves quizzes from the legacy app, so it cannot find a quiz built in this version.
 3. **Click `Save`, then reload your store.**
 
 
@@ -10116,6 +10152,7 @@ Two things make a link popup work here.
     | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
     | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
     | `Popup z-index` | Which other elements the popup sits in front of |
+    | `Popup close button color` | The color of the button that closes the popup |
     | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
     | `Manage app` | Opens the RevenueHunt dashboard |
 4. **Click `Save`.**
@@ -10149,6 +10186,7 @@ A `Link Popup Quiz` section on one page template keeps the popup to that page, a
     | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
     | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
     | `Popup z-index` | Which other elements the popup sits in front of |
+    | `Popup close button color` | The color of the button that closes the popup |
     | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
     | `Manage app` | Opens the RevenueHunt dashboard |
 5. **Click `Save`.**
@@ -10181,6 +10219,7 @@ A `Link Popup Quiz` section on one page template keeps the popup to that page, a
     | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
     | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
     | `Popup z-index` | Which other elements the popup sits in front of |
+    | `Popup close button color` | The color of the button that closes the popup |
     | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
     | `Manage app` | Opens the RevenueHunt dashboard |
 4. **Click `Add section` and pick `Image banner`**, or another section that can hold a button.
@@ -10212,6 +10251,7 @@ A `Link Popup Quiz` section on one page template keeps the popup to that page, a
     | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
     | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
     | `Popup z-index` | Which other elements the popup sits in front of |
+    | `Popup close button color` | The color of the button that closes the popup |
     | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
     | `Manage app` | Opens the RevenueHunt dashboard |
 5. **Add a `Button` block to that template, and type `#quiz` into its link field.**
@@ -12950,14 +12990,16 @@ This article explains how to send your quiz data to a webhook.
 4. **Enter the webhook URL**. Paste the generated URL into the field, and give the webhook a name such as `Skin Care Test Quiz`.
     ![how to webhook add](/images/how_to_shopifyv2_webhooks_connection.png)
     !!! warning "Use a public address"
-        Webhooks to private or internal addresses, such as `localhost` or `192.168.x.x`, are blocked. The URL must be reachable from the internet.
-5. **Configure the webhook**. Toggle the options to choose which quiz data to send. You can also add HTTP headers as key-value pairs.
+        The app refuses a private, internal or invalid address, such as `localhost` or `192.168.x.x`, when you save. It also checks the address before every send. The URL must be reachable from the internet.
+5. **Configure the webhook**. Toggle the options to choose which quiz data to send. You can also add HTTP headers as key-value pairs. A custom `Host` header does not change where the webhook is sent.
 6. **Save your changes**. Click `Save`.
-7. **Send a test webhook**. Click `Send Test` to trigger a sample payload, and check that your webhook receives it.
+7. **Send a test webhook**. Click `Send Test` to trigger a sample payload, and check that your webhook receives it. If the test fails, the message shows the HTTP status your endpoint returned.
     ![how to webhook settings](/images/how_to_shopifyv2_webhooks_connection_successful.png)
 8. **Verify delivery**. Open your endpoint, such as Webhook.site, and confirm a POST request arrived. Check the JSON payload for the right quiz and customer data.
     ![how to webhook settings](/images/how_to_shopifyv2_webhooks_test_connection_result_post.png)
 9. **(Optional) Add more webhooks**. Click `+ Add Webhook` again for each extra URL, and repeat these steps.
+!!! info "What happens when a delivery fails"
+    If a delivery fails for a temporary reason, the app tries again, up to five attempts in total. A delivery that fails for a permanent reason gets one attempt.
 A webhook receives all of the quiz data:
 - The customer's name, email address and phone number.
 - Details of recommended products.
@@ -15434,6 +15476,9 @@ The quiz sends its own GA4 events, so no code is needed.
     ![how to integrate ga4 built for shopify revenuehunt app](/images/how_to_integrate_ga4_shopify_v2.png)
 3. **Click `Save`.**
 4. **Take the quiz once, then check `Reports → Realtime` in GA4 to confirm the events arrive.**
+!!! info "Events need the customer's consent"
+    The quiz sends events to GA4 only after the customer accepts marketing cookies. The customer must also allow the sale of their data, and a browser that sends a Global Privacy Control signal blocks the events.
+    Anything the customer did in the quiz before they consented is not sent later. Expect fewer events than quiz responses in markets where customers often decline cookies. Orders are still attributed to the quiz in the app's own analytics.
 The events you get, without writing any code:
 | Step in the funnel | Event name |
 |---|---|
@@ -16618,13 +16663,17 @@ Quiz Copilot is an AI assistant inside the app. It has read the RevenueHunt docu
 3. **Type your first message into the popup window that opens.**
     ![QuizCopilot Popup Window](https://loom.com/i/68afd9e9eaf9497383582691480beb73?workflows_screenshot=true)
 To drop the current thread and start over, click `New conversation` in the top-right corner of the popup.
+The app and the Quiz builder share one conversation. A thread you start on the Dashboard is still there when you open Quiz Copilot inside the Quiz builder.
 **How a request usually goes**
 Whatever you ask for, the exchange takes the same shape.
 1. **Describe what you want, in your own words.**
-2. **Answer anything Quiz Copilot asks back.** It asks whenever a request could go more than one way.
-3. **Review what it produced, then apply or reject the changes.**
+2. **Answer anything Quiz Copilot asks back.** It asks whenever a request could go more than one way, and some questions come with choices to click.
+3. **Review what it produced, then apply or reject the changes.** A reply that changes the quiz lists every change in one card.
 4. **Keep talking to it, or edit the quiz by hand.** Both work, and you can move between them.
 5. **Click the top-right `Save` button once the quiz is right.** The quiz then appears on your [Dashboard](/reference/dashboard/).
+!!! info "If a message does not go through"
+    `Retry` appears when a message fails to send. Click it to send the same message again.
+    `Stop waiting` appears when a reply makes no progress for 60 seconds. Click it to end the wait, then send your request again.
 **What to ask for**
 ??? example "Create a quiz"
     <div style="position: relative; padding-bottom: 56.34837355718783%; height: 0;"><iframe src="https://www.youtube.com/embed/-aLn5gR-Pbs?si=CpUXSDUwlrfQnCjy&amp;start=16" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
@@ -16651,6 +16700,9 @@ Whatever you ask for, the exchange takes the same shape.
         ![QuizCopilot Building Klaviyo Templates](https://loom.com/i/0bac7b225d8e44dbad1db2b7748c19f5?workflows_screenshot=true)
     3. **Click the `Copy` icon.**
     4. **Paste the code into an HTML block in your Klaviyo email template.**
+??? example "Change the columns of a response export"
+    Ask it to rename, reorder or hide the columns of the CSV file with your quiz responses. It proposes the column changes for you to review.
+    Quiz Copilot can also start the export. It can start three exports per minute, and five in three hours, for one quiz. The `Export CSV` button has no such limit. See [How to Download Quiz Responses](/how-to-guides/download-quiz-responses/).
 ??? example "Translate a quiz"
     <div style="position: relative; padding-bottom: 56.34837355718783%; height: 0;"><iframe src="https://www.youtube.com/embed/c0exzYPtydo?si=cDSpAoLc0j56Q-0j&amp;start=115" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
     Ask it to translate your quiz into another language. It creates a copy of the quiz in that language, and the copy appears on your [Dashboard](/reference/dashboard/) once you save.
@@ -16874,7 +16926,7 @@ Still looking for an answer? See [how to contact customer support](/how-to-guide
 
 --- Shopify Specific Content ---
 
-Install the app from the [Shopify App Store listing](https://apps.shopify.com/product-recommendation-quiz-revenuehunt), then open `RevenueHunt Product Quiz Maker` under `Apps` in your Shopify admin.
+Install the app from the [Shopify App Store listing](https://apps.shopify.com/product-recommendation-quiz-revenuehunt), then open `RH: Product Quiz Builder` under `Apps` in your Shopify admin.
 
 
 
@@ -17263,7 +17315,7 @@ Click the `dropdown list` to select a quiz that will be shown by default to cust
 `v` - Click to collapse the market again, back to the view without languages.
 `Default` - Select the default quiz for a specific region.
 `Language` - Select a default quiz for a specific language in this region.
-`Currency` - Type `{{amount}} EUR` or `${{amount}}` to change the currency format as displayed on the results page.
+`Currency format` - Type `{{amount}} EUR` or `${{amount}}` to change the currency format as displayed on the results page.
 ![manual_shopifyV2_appsettings_shopifycustomers](/images/manual_shopifyV2_appsettings_shopifycustomers.png)
 Enable automatic syncing of quiz leads to your Shopify Customers list. When enabled, every quiz completion that captures an email will create or update a customer profile in Shopify.
 `Enable pushing quiz leads to Shopify Customers` - Tick to sync quiz leads to Shopify Customers. This is a global setting that applies to all quizzes.
@@ -17855,7 +17907,7 @@ The RevenueHunt Quizzes `Dashboard` is where you view, manage and optimize every
 ![dashboard_catalogue](/images/manual_shopifyV2_dashboard.png)
 **Shopify side menu**
 ![dashboard side menu](/images/manual_shopifyV2_sidemenu.png)
-`RevenueHunt Product Quiz Maker` - The dashboard of the app where you can find all the quizzes created.
+`RH: Product Quiz Builder` - The dashboard of the app where you can find all the quizzes created.
 `Publish` - Opens the [Publish](/reference/quiz-builder/share-publish/) instructions for how to add the quiz to the website.
 `Analytics` - Opens the [Analytics tab](/reference/quiz-builder/metrics/#analytics) where you can check the quiz performance.
 `Resources` - Opens the [Resources](/reference/resources/) page with the RevenueHunt tools, reports, quiz templates and recommended apps.
@@ -17865,13 +17917,13 @@ The RevenueHunt Quizzes `Dashboard` is where you view, manage and optimize every
 `Switch to legacy app` - Click to [switch to the legacy version of the app](/reference/dashboard/#switch-to-legacy). All your progress will be saved when you switch versions.
 The Analytics Overview is a summary of the most important metrics for your quizzes.
 ![The analytics overview, collapsed](/images/manual_shopifyV2_topanalytics_folded.png)
-`Skincare Quiz (Morning & Night)` - The default quiz for which the data is displayed. Click on the quiz name to switch to another quiz.
+Quiz name - The quiz for which the data is displayed, the default quiz to begin with. Click on the quiz name to switch to another quiz.
 `Last 30 days` - The period for which the data is displayed. Click on the period to switch to another period.
 ![The date range picker in the analytics overview](/images/manual_shopifyV2_topanalytics_folded_datepicker.png)
 `Quiz responses` - The number of responses the current default quiz received.
 `Drop-off rate` - The percentage of responses that dropped off at each question.
-`Number of orders` - The number of orders the current default quiz generated.
-`Total orders value` - The total value of orders the current default quiz generated.
+`Attributed orders` - The number of orders the current default quiz generated.
+`Attributed revenue` - The total value of orders the current default quiz generated.
 `▼` - click to expand the analytics overview.
 ![The analytics overview, expanded](/images/manual_shopifyV2_topanalytics_unfolded.png)
 `▲` - click to collapse the analytics overview.
@@ -17886,11 +17938,11 @@ A short checklist that covers the three steps to your first working quiz.
 For the longer checklist, see the [Success checklist](#success-checklist).
 `Default quiz` - The main quiz set up for the main Shopify market in your store.
 ![The default quiz, with its response count and optimization score](/images/manual_shopifyV2_defaultquiz.png)
-`4.5K Responses` - Shows the number of responses the current default quiz received.
-`6/9 Quiz optimizations` - Shows the quiz building progress based on the [Success checklist](#success-checklist).
-`Skincare Quiz (Morning & Night)` - Current quiz title.
-`Last saved: 11 Dec 2025, 11:41 AM` - When the quiz was last saved.
-`🌎 United States, International, Spain` - Lists the markets this quiz is the default for.
+`Responses` - Shows the number of responses the current default quiz received.
+`Quiz optimizations` - Shows the quiz building progress based on the [Success checklist](#success-checklist), for example `6/9`.
+Quiz title - The current title of the quiz.
+`Last saved` - The date and time the quiz was last saved.
+`🌎` - Lists the markets this quiz is the default for.
 ![The quiz list with the market filter tabs](/images/manual_shopifyV2_allquizzes.png)
 `All quizzes` - Displays a list of all the quizzes created with this account.
 `Assigned market` - Displays a list of all the quizzes that are assigned to any market in your Shopify Markets.
@@ -17901,9 +17953,9 @@ For the longer checklist, see the [Success checklist](#success-checklist).
 Under `Quiz actions`:
 - `Preview` - Opens the Quiz Preview for testing.
 - `How to publish` - Opens the [Publish](/reference/quiz-builder/share-publish/) instructions that explain how to put the quiz on the website.
-- `Make default quiz` - Sets the quiz as default quiz and makes it the default quiz for the main shop market.
-    !!! info "Make default quiz"
-        After clicking the `Make default quiz` button, the `Set as default quiz` dialog appears. It names the quiz that is about to be replaced.
+- `Make default` - Sets the quiz as default quiz and makes it the default quiz for the main shop market.
+    !!! info "Make default"
+        After clicking the `Make default` button, the `Set as default quiz` dialog appears. It names the quiz that is about to be replaced.
         ![The Set as default quiz confirmation dialog](/images/manual_shopifyV2_dashboard_setasdefaultquiz_dialog.png)
         `Cancel` - Closes the dialog and leaves the current default quiz in place.
         `Set as default` - Confirms the change.
@@ -17917,10 +17969,11 @@ Under `Management`:
 - `Copy quiz ID: JZN98V` - Copies the current quiz ID to clipboard.
 - `Rename` - Lets you rename the current quiz.
 - `Duplicate` - Create a copy of this quiz on the dashboard.
-- `Remove` - Deletes the current quiz.
+- `Remove` - Deletes the current quiz. A dialog asks you to confirm first.
+    ![The Remove quiz confirmation dialog](/images/manual_shopifyV2_dashboard_removequiz_dialog.png)
 !!! warning "Remove default quiz"
     On the default quiz, the `Remove` option is disabled. This prevents you from removing the default quiz.
-    To delete it, first set another quiz as default with `...` > `Make default quiz`. The `Remove` option then becomes available.
+    To delete it, first set another quiz as default with `...` > `Make default`. The `Remove` option then becomes available.
 `Settings` - Opens the [Quiz settings](/reference/quiz-builder/quiz-settings/) menu.
 `Customize` - Opens the [Quiz builder](/reference/quiz-builder/questions/).
 ![The notifications area of the dashboard](/images/manual_shopifyV2_notifications.png)
@@ -17968,7 +18021,7 @@ Click `Select` to confirm the color scheme, `Cancel` to return to the Quizzes or
 Click `Cancel` to return to the Quizzes or `Import` to open the new quiz.
 !!! note "Import quiz instructions"
     For how to export and import a quiz in JSON format, see [how to copy the quiz from one store to another](/how-to-guides/copy-the-quiz-from-one-store-to-another/).
-`Migrate from Legacy App` - Opens a dialog listing all quizzes from your legacy RevenueHunt account. Select a quiz and click `Import Now` to copy it into the Built for Shopify app. Questions, results pages, logic, and design are migrated automatically. The imported quiz will appear in your dashboard with the suffix **(Imported from V1)**.
+`Migrate from legacy` - Opens a dialog listing all quizzes from your legacy RevenueHunt account. Select a quiz and click `Import Now` to copy it into the Built for Shopify app. Questions, results pages, logic, and design are migrated automatically. The imported quiz will appear in your dashboard with the suffix **(Imported from V1)**.
 ![The dialog listing quizzes from the legacy app](/images/manual_shopifyV2_dashboard_createquiz_migratefromlegacyapp_dialog.png){width="500"}
 !!! tip "Migration guide"
     For full details on what migrates and what may need manual follow-up, check [how to migrate a legacy quiz to the Built for Shopify app](/how-to-guides/migrate-shopify-legacy-quiz/).
@@ -18277,10 +18330,10 @@ Next: [App Settings](/reference/app-settings/) →
 --- Shopify Specific Content ---
 
 ![The Plans and pricing tab in App settings](/images/manual_shopifyv2_plans.png)
-`Your current plan` - The plan you are on, its response allowance, and how many responses your quizzes collected in the last 30 days.
+`Your current plan` - The plan you are on, its response allowance, and how many responses your quizzes collected in the last 30 days. A response is a quiz a customer takes, or a chat with your shopping assistant.
 `Manage v` - Opens the menu for cancelling your current plan.
 `Billing period` - Choose `Monthly` or `Annual (save 20%)`. If you are on an annual plan, this page shows your price as annual.
-`Plan details` - Lists every plan with its `Monthly fee`, `Max. responses` and `Cost per response`. The plan you are on is marked `Current`.
+`Plan details` - Lists every plan with its `Monthly fee`, `Responses / 30 days` and `Cost per response`. The plan you are on is marked `Current`.
 `Upgrade` - Moves you to that plan.
 `Newsletter code` - Enter a promotional code to redeem a discount or to switch on advanced features. Click `Redeem` to apply it.
 !!! info "30 day money back guarantee"
@@ -18777,18 +18830,21 @@ In the Responses section you will find a list of the latest quiz responses sorte
 !!! warning "Test responses removal"
     Admin responses and quiz previews are removed from the list **after an hour** so they do not count towards your plan limits.
 `All` / `With recommendations` / `No recommendations` - Switch to filter responses that received product recommendations and those that did not.
-`Export CSV` - Download the selected responses in a CSV file format. A popup opens where you pick the email address to send the CSV file to. For security reasons, exports can only be sent to your shop's contact email or pre-authorized email addresses. [Contact support](/how-to-guides/contact-customer-support/) to add additional authorized emails.
+`Export CSV` - Download the selected responses in a CSV file format. A popup opens where you pick the email address to send the CSV file to. For security reasons, exports can only be sent to your shop's contact email or pre-authorized email addresses. [Contact support](/how-to-guides/contact-customer-support/) to add additional authorized emails. Click `Customize columns` in the popup to rename, reorder and hide the columns of the file. See [How to Download Quiz Responses](/how-to-guides/download-quiz-responses/#download-all-responses).
 ![The Export CSV popup, asking where to send the file](/images/manual_shopifyV2_quizbuilder_responses_exportCSV.png)
 `Response date` - The date and time the response has been submitted.
 `Type` - The type of quiz response, for example `Preview` or `Customer`. Preview responses are created when you click the `Preview` button in the quiz builder. Customer responses are created when a customer completes the quiz on the live site.
 `Name` - Name provided by the customer.
 `Email` - Email provided by the customer.
+`Tags` - The number of customer tags the response applied.
+`Integrations` - How many integrations received the response, and how many failed.
 `Recommendations` - The number of recommended products.
-`View` - Opens a menu with two options.
+`...` - Opens a menu with three options.
 ![The View menu, and the Analysis button beside it](/images/manual_shopifyV2_quizbuilder_responses_viewmenu.png)
 - `View response` - Opens the response in a new tab.
 - `Debug mode` - Opens the response in debug mode.
-`Analysis` - A separate button next to `View`. Opens the [response analysis](#response-analysis) page.
+- `Copy response ID` - Copies the ID of the response to the clipboard.
+`Analysis` - A separate button next to `...`. Opens the [response analysis](#response-analysis) page.
 Each response analysis page displays the following sections:
 ![A response analysis page](/images/manual_shopifyV2_quizbuilder_responses_sample1.png)
 `Analyze response` - Click to open the [Quiz Copilot](/how-to-guides/use-quiz-copilot/) chat window. The Copilot will ask you the following question: *"I can help you analyze this quiz response. What seems to be the issue? You can select a common question below or type your own."* Reply, and the Copilot analyses the response. It identifies the root cause and suggests improvements.
@@ -18840,12 +18896,12 @@ Click the `Quiz name` to change the quiz.
     If you have just received new responses, allow a few minutes for them to appear in all analytics cards.
 **DEFAULT ANALYTICS CARDS**
 By default you see five blocks with the following metrics:
-![The Quiz Responses card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_quizresponses.png)
-`Quiz Responses` - Number of people who have completed the quiz. Test responses (completed via the Test quiz button) are deleted from your metrics after one hour. `1.4K` - number of responses received in a specified period (in black). `↗34.20%` - growth compared to last period (in green).
-![The Number of orders card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_nroforders.png)
-`Number of orders` - Number of people who have placed an order after completing this quiz. `149` - number of orders received in a specified period (in black). `↗8.76%` - growth compared to last period (in green).
-![The Total orders value card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_totordersvalue.png)
-`Total orders value` - Total value of orders placed after taking this quiz. `€10,612.00` - total value of orders in a specified period (in black). `↗2.01%` - growth compared to last period (in green).
+![The Quiz responses card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_quizresponses.png)
+`Quiz responses` - Number of people who have completed the quiz. Test responses (completed via the Test quiz button) are deleted from your metrics after one hour. The figure in black is the number of responses received in the selected period. When a comparison is selected, the percentage beside it shows the change against the comparison period.
+![The Attributed orders card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_nroforders.png)
+`Attributed orders` - Number of people who have placed an order after completing this quiz. The figure in black is the number of orders received in the selected period. When a comparison is selected, the percentage beside it shows the change against the comparison period.
+![The Attributed revenue card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_totordersvalue.png)
+`Attributed revenue` - Total value of orders placed after taking this quiz. The figure in black is the total value of orders in the selected period. When a comparison is selected, the percentage beside it shows the change against the comparison period.
 !!! info "Tracking order values"
     To track order values, connect your quiz to Shopify Customers in [App settings](/reference/app-settings/#shopify-customers).
 ![The Drop-off card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_dropoff.png)
@@ -18860,7 +18916,7 @@ If you want to edit the Analytics page or add more insights click `Customize`.
 ![The Customize button on the Analytics page](/images/manual_shopifyV2_quizbuilder_metrics_analytics_customizebutton.png)
 This opens a side bar with the available analytics cards, or blocks:
 ![The side bar of analytics cards you can add](/images/manual_shopifyV2_quizbuilder_metrics_analytics_customize.png)
-Click on a card you want to add and it is placed on the analytics dashboard. You can then re-arrange and resize each card on the dashboard. Click `Save` once done editing the analytics dashboard.
+Click on a card you want to add and it is placed on the analytics dashboard. You can then re-arrange and resize each card on the dashboard, with the mouse or with the keyboard. The date and comparison filters stay usable while you customize. Click `Save` once done editing the analytics dashboard.
 ![A customized analytics dashboard](/images/manual_shopifyV2_quizbuilder_metrics_analytics_customized.png)
 !!! note
     Note that the hover-over option for a specific graph is only available once the changes have been saved with the top `Save` button.
@@ -18878,14 +18934,14 @@ Click on a card you want to add and it is placed on the analytics dashboard. You
 `Average order value` - Average value of the orders placed after taking a quiz. `€2,240.43` - average order value received in a specified period (in black). `↙4.60%` - growth compared to last period (in green).
 **Conversion metrics**
 ![The Conversion rate card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_conversionrate.png)
-`Conversion rate` - Orders divided by total quiz completions for the selected window. `10.7%`- conversion rate in a specified period (in black). `-2.5%` - compared to selected comparison quiz/period. `1.4K responses`- number of responses in a specified period. `149 orders` - number of orders received in a specified period.
+`Conversion rate` - Orders divided by total quiz completions for the selected window. The figure in black is the conversion rate in the selected period, followed by the change against the selected comparison quiz or period. Below it, the card shows the number of responses and the number of orders in the selected period.
 **Engagement metrics**
 ![The Recommended items card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_recommendeditems.png)
 `Recommended items`- See which recommended items are displayed most often in the results page. Shows which products were displayed most often on the Results page of your quiz. Each bar represents the share of total quiz completions in which a specific product appeared as a recommendation. `Step titles` (e.g. Step 1 – Cleanser, Step 3 – Moisturizer) correspond to the product slots or sections you configured in your quiz results. `Impressions` indicate how many times that step or product was shown to customers during the selected time range. `Percentages` show the relative frequency of each product being displayed within its step.
 !!! example
     In **Step 3 – Moisturizer**, from 274 impressions, 62.0% of customers were shown `Organix Facial Moisturizer`, 19.0% saw `Moisturizing Cream-Gel`, 10.9% saw `Oil-Free Moisture Lotion`, 4.7% saw `Ultra Facial Deep Moisture Balm`, and 3.3% saw `Oil-Free Moisture – Combination Skin`.
-![The Results page distribution card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_resultspagedistribution.png)
-`Results page distribution` - See which results pages are displayed most often to customers. Shows how often each results page in your quiz is displayed to customers. Each bar represents the share of total quiz completions that led to a particular results page. `Responses` indicate the total number of completed quizzes in the selected period. `Percentages` show how frequently each results page appeared relative to total completions.
+![The Results distribution card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_resultspagedistribution.png)
+`Results distribution` - See which results pages are displayed most often to customers. Shows how often each results page in your quiz is displayed to customers. Each bar represents the share of total quiz completions that led to a particular results page. `Responses` indicate the total number of completed quizzes in the selected period. `Percentages` show how frequently each results page appeared relative to total completions.
 !!! example
     From 7 responses, 42.9% of customers saw `Results page 2`, 42.9% saw `Results page 1`, and 14.3% saw `Results page 3`.
 ![The Section visibility card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_sectionvisibility.png)
@@ -20041,6 +20097,8 @@ In Quiz settings you can change the quiz language and currency, and edit button 
 `Proceed to Checkout ({{count}})` - Default text on the product CTA button when checkout settings are set to "Add to Cart" and "Go to checkout". | Results page
 `Proceed to Cart ({{count}})` - Default text on the product CTA button when checkout settings are set to "Add to Cart" and "Go to cart". | Results page
 `{{count}} in cart` - Default text on the product CTA button when a customer added something to the cart when checkout settings are set to "Add to Cart". | Results page
+`Increase quantity` - Default text on the button that raises the quantity of a product. | Results page
+`Decrease quantity` - Default text on the button that lowers the quantity of a product. | Results page
 !!! info
     The variable {{count}} will be replaced with the number of items in the cart.
 **Helpers**
@@ -20938,6 +20996,7 @@ Below, you will find step-by-step instructions on how to publish the default qui
     `Mobile popup width (% of screen)` - The popup width on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)`.
     `Mobile popup height (% of screen)` - The popup height on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)`.
     `Popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
+    `Popup close button color` - Adjust the color of the button that closes the popup.
     `Quiz ID (optional)` - Enter a quiz ID to show a specific quiz. Leave blank to load the default.
     `Manage app` - Opens the RevenueHunt dashboard with full settings and options.
 4. **Click `Save`.**
@@ -20959,6 +21018,7 @@ Below, you will find step-by-step instructions on how to publish the default qui
     `Mobile popup width (% of screen)` - The popup width on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)`.
     `Mobile popup height (% of screen)` - The popup height on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)`.
     `Popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
+    `Popup close button color` - Adjust the color of the button that closes the popup.
     `Quiz ID (optional)` - Enter a quiz ID to show a specific quiz. Leave blank to load the default.
     `Manage app` - Opens the RevenueHunt dashboard with full settings and options.
 6. **Click `Save`.**
@@ -21016,13 +21076,14 @@ Below, you will find step-by-step instructions on how to publish the default qui
     ![The Automatic Popup Quiz app embed in the theme editor](/images/manual_shopifyV2_quizbuilder_share_publish_onlinestore_automatic.png)
 2. **Adjust the popup options:**
     ![The automatic popup options](/images/manual_shopifyV2_quizbuilder_share_publish_automatic_options.png)
-    `Popup Delay (in seconds)` - Set up the number of seconds after which the quiz popup will be automatically displayed.
+    `Popup delay (in seconds)` - Set up the number of seconds after which the quiz popup will be automatically displayed.
     `Popup Width (% of screen)` - Controls the width of the quiz popup window as a percentage of the customer's screen width.
     `Popup Height (% of screen)` - Controls the height of the quiz popup window as a percentage of the customer's screen height.
     `Mobile popup width (% of screen)` - The popup width on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)`.
     `Mobile popup height (% of screen)` - The popup height on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)`.
     `Popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
-    `Trigger Popup on Exit Intent` - Show the automatic popup when the customer shows exit intent (moving cursor towards closing the tab/window).
+    `Popup close button color` - Adjust the color of the button that closes the popup.
+    `Trigger popup on exit intent` - Show the automatic popup when the customer shows exit intent (moving cursor towards closing the tab/window).
     `Quiz ID (optional)` - Enter a quiz ID to show a specific quiz. Leave blank to load the default.
 3. **Click `Save`.** From now on, the automatic popup will be triggered on all the pages.
 !!! tip "Step-by-step instructions"
@@ -21038,13 +21099,14 @@ Below, you will find step-by-step instructions on how to publish the default qui
 5. **In the `Auto Popup Quiz` block, adjust the automatic popup settings.**
     ![The Auto Popup Quiz block added to a page template](/images/manual_shopifyv2_pagelevel_autopopup_added.png)
     ![The automatic popup options](/images/manual_shopifyV2_quizbuilder_share_publish_automatic_options.png)
-    `Popup Delay (in seconds)` - Set up the number of seconds after which the quiz popup will be automatically displayed.
+    `Popup delay (in seconds)` - Set up the number of seconds after which the quiz popup will be automatically displayed.
     `Popup Width (% of screen)` - Controls the width of the quiz popup window as a percentage of the customer's screen width.
     `Popup Height (% of screen)` - Controls the height of the quiz popup window as a percentage of the customer's screen height.
     `Mobile popup width (% of screen)` - The popup width on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)`.
     `Mobile popup height (% of screen)` - The popup height on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)`.
     `Popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
-    `Trigger Popup on Exit Intent` - Show the automatic popup when the customer shows exit intent (moving cursor towards closing the tab/window).
+    `Popup close button color` - Adjust the color of the button that closes the popup.
+    `Trigger popup on exit intent` - Show the automatic popup when the customer shows exit intent (moving cursor towards closing the tab/window).
     `Quiz ID (optional)` - Enter a quiz ID to show a specific quiz. Leave blank to load the default.
 6. **Click `Save`.** From now on, the automatic popup will be triggered on that page or any page that uses the same template.
 7. **Remember to apply the new page template to the page you want to add the automatic popup to.**
@@ -21081,20 +21143,22 @@ This method involves activating the `Link Popup Quiz` app embed in your store th
 !!! info "What is a Chat Popup?"
     A quiz popup that opens when a customer clicks a chat-like button.
 **On every page**{ #chat-on-every-page }
-1. **To add a chat popup to your website, in Shopify, go to `Online Store > Theme` and click `Customize`.** Open `App Embeds` and toggle the button to activate the `Chat Button Quiz`.
-    ![The Chat Button Quiz app embed in the theme editor](/images/manual_shopifyV2_quizbuilder_share_publish_onlinestore_chat.png)
+1. **To add a chat popup to your website, in Shopify, go to `Online Store > Theme` and click `Customize`.** Open `App Embeds` and toggle the button to activate the `Quiz Button`.
+    ![The Quiz Button app embed in the theme editor](/images/manual_shopifyV2_quizbuilder_share_publish_onlinestore_chat.png)
 2. **Adjust the chat button options:**
     ![The chat button options](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
-    `Chat Button Color` - Adjust the color of the chat button by selecting one from the tool or adding a #color.
-    `Chat Icon Color` - Adjust the color of the chat icon by selecting one from the tool or adding a #color.
-    `Hide after quiz completion` - Hide the chat button after the customer reaches the results page. Toggle to activate.
+    `Quiz button color` - Adjust the color of the chat button by selecting one from the tool or adding a #color.
+    `Chat icon color` - Adjust the color of the chat icon by selecting one from the tool or adding a #color.
+    `Hide after quiz completion` - Hide the chat button after the customer finishes the quiz. This includes a quiz that ends in a redirect, and a quiz with `Save quiz progress` off. Toggle to activate.
     `Show notification dot` - Show the small red notification dot on the chat icon. Toggle to activate.
     `Greeting message` - Show and edit the greeting message displayed next to the chat icon. Leave it empty to hide
     `Popup Width (% of screen)` - Controls the width of the quiz popup window as a percentage of the customer's screen width.
     `Popup Height (% of screen)` - Controls the height of the quiz popup window as a percentage of the customer's screen height.
     `Mobile popup width (% of screen)` - The popup width on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)`.
     `Mobile popup height (% of screen)` - The popup height on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)`.
-    `Popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
+    `Quiz button z-index` - Determines the stacking order of the chat button relative to other elements on the webpage.
+    `Quiz popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
+    `Popup close button color` - Adjust the color of the button that closes the popup.
     `Quiz ID (optional)` - Enter a quiz ID to show a specific quiz. Leave blank to load the default.
     `Manage app` - Opens the RevenueHunt dashboard with full settings and options.
 3. **Click `Save`.** From now on, the chat popup will show up on every page.
@@ -21104,14 +21168,14 @@ This method involves activating the `Link Popup Quiz` app embed in your store th
 1. **In Shopify, go to `Online Store > Theme` and click `Customize`.**
 2. **From the `Home page` menu at the top, go to `Pages`.**
 3. **Open the page template you want to add the chat popup to, or create a new one.**
-4. **Click `+ Add section`, then `Apps`.** From the list, pick the `Chat Button Quiz`.
-    ![Adding the Chat Button Quiz section to a page template](/images/manual_shopifyv2_pagelevel_chat_add.png)
+4. **Click `+ Add section`, then `Apps`.** From the list, pick the `Quiz Button`.
+    ![Adding the Quiz Button section to a page template](/images/manual_shopifyv2_pagelevel_chat_add.png)
 5. **Adjust the chat button options:**
-    ![The Chat Button Quiz section added to a page template](/images/manual_shopifyv2_pagelevel_chat_added.png)
+    ![The Quiz Button section added to a page template](/images/manual_shopifyv2_pagelevel_chat_added.png)
     ![The chat button options](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
-    `Chat Button Color` - Adjust the color of the chat button by selecting one from the tool or adding a #color.
-    `Chat Icon Color` - Adjust the color of the chat icon by selecting one from the tool or adding a #color.
-    `Hide after quiz completion` - Hide the chat button after the customer reaches the results page. Toggle to activate.
+    `Quiz button color` - Adjust the color of the chat button by selecting one from the tool or adding a #color.
+    `Chat icon color` - Adjust the color of the chat icon by selecting one from the tool or adding a #color.
+    `Hide after quiz completion` - Hide the chat button after the customer finishes the quiz. This includes a quiz that ends in a redirect, and a quiz with `Save quiz progress` off. Toggle to activate.
     `Show notification dot` - Show the small red notification dot on the chat icon. Toggle to activate.
     `Greeting message` - Show and edit the greeting message displayed next to the chat icon. Leave it empty to hide
     `Popup width (% of screen)` - Controls the width of the quiz popup window as a percentage of the customer's screen width.
@@ -22290,8 +22354,8 @@ By default, quiz result prices follow the currency format in your Shopify Market
     If `USD` is the default currency format for your US market, the results page shows prices as `25 USD`.
 To change the format for a specific market:
 1. **Go to [`App settings`](/reference/app-settings/) and open the [`Shopify Markets`](/reference/app-settings/#shopify-markets) tab.**
-2. **Click the `>` arrow on a market.** It expands to show a language dropdown and a `Currency` field.
-3. **In the `Currency` field, enter the format you want.**
+2. **Click the `>` arrow on a market.** It expands to show a language dropdown and a `Currency format` field.
+3. **In the `Currency format` field, enter the format you want.**
     !!! example
         - `${{amount}}` shows prices as $25.00 rather than 25 USD.
         - `€{{amount}}` shows prices as €25.00 rather than 25 EUR.

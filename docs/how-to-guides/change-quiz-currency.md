@@ -31,7 +31,7 @@ This article explains how to set the currency a quiz shows its prices in, and wh
 
         The quiz then shows its prices in that market's currency.
 
-    4. **Set how the price reads, in the `Currency` field.** Type `{{amount}} EUR` or `${{amount}}`, whichever suits the market.
+    4. **Set how the price reads, in the `Currency format` field.** Type `{{amount}} EUR` or `${{amount}}`, whichever suits the market.
 
         ![Currency format field in the Shopify Markets tab](/images/manual_shopifyV2_appsettings_markets_showall.png)
 

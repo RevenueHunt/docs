@@ -114,6 +114,12 @@ This makes the middle of the funnel visible: how many people who land actually s
     3. **Click `Save`.**
     4. **Take the quiz once, then check `Reports → Realtime` in GA4 to confirm the events arrive.**
 
+    !!! info "Events need the customer's consent"
+
+        The quiz sends events to GA4 only after the customer accepts marketing cookies. The customer must also allow the sale of their data, and a browser that sends a Global Privacy Control signal blocks the events.
+
+        Anything the customer did in the quiz before they consented is not sent later. Expect fewer events than quiz responses in markets where customers often decline cookies. Orders are still attributed to the quiz in the app's own analytics.
+
     The events you get, without writing any code:
 
     | Step in the funnel | Event name |

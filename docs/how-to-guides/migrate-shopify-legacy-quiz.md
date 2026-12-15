@@ -16,13 +16,13 @@ You can import a quiz from the legacy RevenueHunt app into the 💎 Built for Sh
         - The Built for Shopify version has to be installed and active. See [how to install the app](/how-to-guides/install-app/).
         - Your legacy quizzes are left alone. The import makes a copy, and nothing is removed from the legacy app.
 
-    1. **Open `RevenueHunt Product Quiz Maker` in your Shopify admin.**
+    1. **Open `RH: Product Quiz Builder` in your Shopify admin.**
 
     2. **On the Dashboard, click `Create new quiz`.**
 
-    3. **Select `Migrate from Legacy App` from the menu that opens.**
+    3. **Select `Migrate from legacy` from the menu that opens.**
 
-        ![The Create new quiz menu, showing Migrate from Legacy App](/images/manual_shopifyV2_dashboard_createquiz_migratefromlegacyapp_menu.png)
+        ![The Create new quiz menu, showing Migrate from legacy](/images/manual_shopifyV2_dashboard_createquiz_migratefromlegacyapp_menu.png)
 
     4. **Find your quiz in the list and read its row.** Each row carries the quiz name, how many questions and results pages it holds, and when it was last edited. A green tick marks what will migrate, and a yellow notice marks anything that will not.
 
@@ -38,7 +38,7 @@ You can import a quiz from the legacy RevenueHunt app into the 💎 Built for Sh
 
     !!! note "You run this from the other side"
 
-        `Migrate from Legacy App` sits in the Built for Shopify dashboard, not in this one.
+        `Migrate from legacy` sits in the Built for Shopify dashboard, not in this one.
 
         Select `Switch to Built for Shopify` in the Shopify side menu first, then follow the Shopify tab. Your progress is saved in both versions. See [how to install the app](/how-to-guides/install-app/).
 
@@ -46,7 +46,7 @@ You can import a quiz from the legacy RevenueHunt app into the 💎 Built for Sh
 
     !!! note "Not part of this version"
 
-        `Migrate from Legacy App` moves a quiz between the two Shopify apps, so it has nothing to do here.
+        `Migrate from legacy` moves a quiz between the two Shopify apps, so it has nothing to do here.
 
         To move a quiz to a different store, see [how to copy the quiz from one store to another](/how-to-guides/copy-the-quiz-from-one-store-to-another/).
 
@@ -54,7 +54,7 @@ You can import a quiz from the legacy RevenueHunt app into the 💎 Built for Sh
 
     !!! note "Not part of this version"
 
-        `Migrate from Legacy App` moves a quiz between the two Shopify apps, so it has nothing to do here.
+        `Migrate from legacy` moves a quiz between the two Shopify apps, so it has nothing to do here.
 
         To move a quiz to a different store, see [how to copy the quiz from one store to another](/how-to-guides/copy-the-quiz-from-one-store-to-another/).
 
@@ -62,7 +62,7 @@ You can import a quiz from the legacy RevenueHunt app into the 💎 Built for Sh
 
     !!! note "Not part of this version"
 
-        `Migrate from Legacy App` moves a quiz between the two Shopify apps, so it has nothing to do here.
+        `Migrate from legacy` moves a quiz between the two Shopify apps, so it has nothing to do here.
 
         To move a quiz to a different store, see [how to copy the quiz from one store to another](/how-to-guides/copy-the-quiz-from-one-store-to-another/).
 
@@ -70,7 +70,7 @@ You can import a quiz from the legacy RevenueHunt app into the 💎 Built for Sh
 
     !!! note "Not part of this version"
 
-        `Migrate from Legacy App` moves a quiz between the two Shopify apps, so it has nothing to do here.
+        `Migrate from legacy` moves a quiz between the two Shopify apps, so it has nothing to do here.
 
         To move a quiz to a different store, see [how to copy the quiz from one store to another](/how-to-guides/copy-the-quiz-from-one-store-to-another/).
 

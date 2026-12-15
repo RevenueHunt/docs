@@ -18,7 +18,7 @@ It runs on Shopify, WooCommerce, Magento and BigCommerce, and as a standalone ap
 
 === "Shopify"
 
-    Install the app from the [Shopify App Store listing](https://apps.shopify.com/product-recommendation-quiz-revenuehunt), then open `RevenueHunt Product Quiz Maker` under `Apps` in your Shopify admin.
+    Install the app from the [Shopify App Store listing](https://apps.shopify.com/product-recommendation-quiz-revenuehunt), then open `RH: Product Quiz Builder` under `Apps` in your Shopify admin.
 
 === "Shopify (Legacy)"
 

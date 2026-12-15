@@ -50,7 +50,7 @@ description: "Track RevenueHunt quiz metrics including responses, analytics, dro
 
     `All` / `With recommendations` / `No recommendations` - Switch to filter responses that received product recommendations and those that did not.
 
-    `Export CSV` - Download the selected responses in a CSV file format. A popup opens where you pick the email address to send the CSV file to. For security reasons, exports can only be sent to your shop's contact email or pre-authorized email addresses. [Contact support](/how-to-guides/contact-customer-support/) to add additional authorized emails.
+    `Export CSV` - Download the selected responses in a CSV file format. A popup opens where you pick the email address to send the CSV file to. For security reasons, exports can only be sent to your shop's contact email or pre-authorized email addresses. [Contact support](/how-to-guides/contact-customer-support/) to add additional authorized emails. Click `Customize columns` in the popup to rename, reorder and hide the columns of the file. See [How to Download Quiz Responses](/how-to-guides/download-quiz-responses/#download-all-responses).
 
     ![The Export CSV popup, asking where to send the file](/images/manual_shopifyV2_quizbuilder_responses_exportCSV.png)
 
@@ -62,16 +62,21 @@ description: "Track RevenueHunt quiz metrics including responses, analytics, dro
 
     `Email` - Email provided by the customer.
 
+    `Tags` - The number of customer tags the response applied.
+
+    `Integrations` - How many integrations received the response, and how many failed.
+
     `Recommendations` - The number of recommended products.
 
-    `View` - Opens a menu with two options.
+    `...` - Opens a menu with three options.
 
     ![The View menu, and the Analysis button beside it](/images/manual_shopifyV2_quizbuilder_responses_viewmenu.png)
 
     - `View response` - Opens the response in a new tab.
     - `Debug mode` - Opens the response in debug mode.
+    - `Copy response ID` - Copies the ID of the response to the clipboard.
 
-    `Analysis` - A separate button next to `View`. Opens the [response analysis](#response-analysis) page.
+    `Analysis` - A separate button next to `...`. Opens the [response analysis](#response-analysis) page.
 
 === "Shopify (Legacy)"
 
@@ -462,17 +467,17 @@ description: "Track RevenueHunt quiz metrics including responses, analytics, dro
 
     By default you see five blocks with the following metrics:
 
-    ![The Quiz Responses card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_quizresponses.png)
+    ![The Quiz responses card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_quizresponses.png)
 
-    `Quiz Responses` - Number of people who have completed the quiz. Test responses (completed via the Test quiz button) are deleted from your metrics after one hour. `1.4K` - number of responses received in a specified period (in black). `↗34.20%` - growth compared to last period (in green).
+    `Quiz responses` - Number of people who have completed the quiz. Test responses (completed via the Test quiz button) are deleted from your metrics after one hour. The figure in black is the number of responses received in the selected period. When a comparison is selected, the percentage beside it shows the change against the comparison period.
 
-    ![The Number of orders card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_nroforders.png)
+    ![The Attributed orders card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_nroforders.png)
 
-    `Number of orders` - Number of people who have placed an order after completing this quiz. `149` - number of orders received in a specified period (in black). `↗8.76%` - growth compared to last period (in green).
+    `Attributed orders` - Number of people who have placed an order after completing this quiz. The figure in black is the number of orders received in the selected period. When a comparison is selected, the percentage beside it shows the change against the comparison period.
 
-    ![The Total orders value card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_totordersvalue.png)
+    ![The Attributed revenue card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_totordersvalue.png)
 
-    `Total orders value` - Total value of orders placed after taking this quiz. `€10,612.00` - total value of orders in a specified period (in black). `↗2.01%` - growth compared to last period (in green).
+    `Attributed revenue` - Total value of orders placed after taking this quiz. The figure in black is the total value of orders in the selected period. When a comparison is selected, the percentage beside it shows the change against the comparison period.
 
     !!! info "Tracking order values"
 
@@ -734,7 +739,7 @@ description: "Track RevenueHunt quiz metrics including responses, analytics, dro
 
     ![The side bar of analytics cards you can add](/images/manual_shopifyV2_quizbuilder_metrics_analytics_customize.png)
 
-    Click on a card you want to add and it is placed on the analytics dashboard. You can then re-arrange and resize each card on the dashboard. Click `Save` once done editing the analytics dashboard.
+    Click on a card you want to add and it is placed on the analytics dashboard. You can then re-arrange and resize each card on the dashboard, with the mouse or with the keyboard. The date and comparison filters stay usable while you customize. Click `Save` once done editing the analytics dashboard.
 
     ![A customized analytics dashboard](/images/manual_shopifyV2_quizbuilder_metrics_analytics_customized.png)
 
@@ -769,7 +774,7 @@ description: "Track RevenueHunt quiz metrics including responses, analytics, dro
 
     ![The Conversion rate card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_conversionrate.png)
 
-    `Conversion rate` - Orders divided by total quiz completions for the selected window. `10.7%`- conversion rate in a specified period (in black). `-2.5%` - compared to selected comparison quiz/period. `1.4K responses`- number of responses in a specified period. `149 orders` - number of orders received in a specified period.
+    `Conversion rate` - Orders divided by total quiz completions for the selected window. The figure in black is the conversion rate in the selected period, followed by the change against the selected comparison quiz or period. Below it, the card shows the number of responses and the number of orders in the selected period.
 
     **Engagement metrics**
 
@@ -780,9 +785,9 @@ description: "Track RevenueHunt quiz metrics including responses, analytics, dro
     !!! example
         In **Step 3 – Moisturizer**, from 274 impressions, 62.0% of customers were shown `Organix Facial Moisturizer`, 19.0% saw `Moisturizing Cream-Gel`, 10.9% saw `Oil-Free Moisture Lotion`, 4.7% saw `Ultra Facial Deep Moisture Balm`, and 3.3% saw `Oil-Free Moisture – Combination Skin`.
 
-    ![The Results page distribution card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_resultspagedistribution.png)
+    ![The Results distribution card](/images/manual_shopifyV2_quizbuilder_metrics_analytics_resultspagedistribution.png)
 
-    `Results page distribution` - See which results pages are displayed most often to customers. Shows how often each results page in your quiz is displayed to customers. Each bar represents the share of total quiz completions that led to a particular results page. `Responses` indicate the total number of completed quizzes in the selected period. `Percentages` show how frequently each results page appeared relative to total completions.
+    `Results distribution` - See which results pages are displayed most often to customers. Shows how often each results page in your quiz is displayed to customers. Each bar represents the share of total quiz completions that led to a particular results page. `Responses` indicate the total number of completed quizzes in the selected period. `Percentages` show how frequently each results page appeared relative to total completions.
 
     !!! example
         From 7 responses, 42.9% of customers saw `Results page 2`, 42.9% saw `Results page 1`, and 14.3% saw `Results page 3`.

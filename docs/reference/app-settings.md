@@ -133,7 +133,7 @@ description: "Configure RevenueHunt app settings including contact emails, notif
 
     `Language` - Select a default quiz for a specific language in this region.
 
-    `Currency` - Type `{{amount}} EUR` or `${{amount}}` to change the currency format as displayed on the results page.
+    `Currency format` - Type `{{amount}} EUR` or `${{amount}}` to change the currency format as displayed on the results page.
 
 
 === "Shopify (Legacy)"

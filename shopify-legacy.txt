@@ -984,13 +984,13 @@ The Built for Shopify version does not connect to ActiveCampaign directly yet. S
 
 !!! info
 
-    You do not need to rebuild anything from scratch: **you can import an existing Legacy quiz into the Built for Shopify app with the `Migrate from Legacy App` option**, which copies over your questions, choices, results pages, logic, and design. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/) for the steps and the few settings that need a manual follow-up. You can also switch between the Legacy and Built for Shopify versions at any time.
+    You do not need to rebuild anything from scratch: **you can import an existing Legacy quiz into the Built for Shopify app with the `Migrate from legacy` option**, which copies over your questions, choices, results pages, logic, and design. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/) for the steps and the few settings that need a manual follow-up. You can also switch between the Legacy and Built for Shopify versions at any time.
 
 1. **Open the [Shopify App Store listing](https://apps.shopify.com/product-recommendation-quiz-revenuehunt) and click `Add app`.**
 
 2. **Grant the permissions that connect the app to your store.**
 
-3. **In your Shopify admin, go to `Apps` and open `RevenueHunt Product Quiz Maker`.**
+3. **In your Shopify admin, go to `Apps` and open `RH: Product Quiz Builder`.**
 
 4. **Select `Switch to Built for Shopify` in the Shopify side menu.**
 
@@ -7216,7 +7216,7 @@ This article explains how to copy a quiz from one store to another, and what hap
 !!! warning "Install the app on both stores first"
     The quiz can only arrive somewhere the app is already running. See [how to install the app](/how-to-guides/install-app/).
 !!! info "Moving a quiz between versions is a different job"
-    To bring a quiz from the legacy app into the Built for Shopify version on the same store, use [Migrate from Legacy App](/how-to-guides/migrate-shopify-legacy-quiz/) instead.
+    To bring a quiz from the legacy app into the Built for Shopify version on the same store, use [Migrate from legacy](/how-to-guides/migrate-shopify-legacy-quiz/) instead.
 1. **Go to [Quiz Settings > General](/reference/quiz-builder/quiz-settings/#general) in the store you are copying from.**
 2. **Find `Export quiz to another store` and click `get code`.** A popup shows a unique code.
     ![Export Quiz Step](/images/how_to_copy_the_quiz_step_1_v2.gif)
@@ -8250,7 +8250,7 @@ This article explains how to install the RevenueHunt app on each platform, and h
 The legacy app installs from the same Shopify App Store listing as the current one. You choose between the two interfaces inside the app.
 1. **Open the [Shopify App Store listing](https://apps.shopify.com/product-recommendation-quiz-revenuehunt) and click `Add app`.**
 2. **Grant the permissions that connect the app to your store.**
-3. **In your Shopify admin, go to `Apps` and open `RevenueHunt Product Quiz Maker`.**
+3. **In your Shopify admin, go to `Apps` and open `RH: Product Quiz Builder`.**
 4. **Check that the app opens on its [Dashboard](/reference/dashboard/).** That is where your quizzes are listed.
 Work through the [Success Checklist](/reference/dashboard/#success-checklist) next, to build and publish your first quiz.
 !!! tip "Moving to the Built for Shopify version"
@@ -8259,7 +8259,7 @@ Work through the [Success Checklist](/reference/dashboard/#success-checklist) ne
         ![Switching from the legacy app to Built for Shopify](/images/switch-to-bfs.png)
     3. **Confirm the app access and permissions.**
     Your progress is saved in both versions, and you can switch back whenever you want.
-    To bring a quiz you have already built across, use `Migrate from Legacy App` in the [New quiz](/reference/dashboard/#new-quiz) menu. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/).
+    To bring a quiz you have already built across, use `Migrate from legacy` in the [New quiz](/reference/dashboard/#new-quiz) menu. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/).
 
 
 
@@ -8708,7 +8708,7 @@ This article explains how to import a legacy Shopify quiz into the Built for Sho
 --- Shopify (Legacy) Specific Content ---
 
 !!! note "You run this from the other side"
-    `Migrate from Legacy App` sits in the Built for Shopify dashboard, not in this one.
+    `Migrate from legacy` sits in the Built for Shopify dashboard, not in this one.
     Select `Switch to Built for Shopify` in the Shopify side menu first, then follow the Shopify tab. Your progress is saved in both versions. See [how to install the app](/how-to-guides/install-app/).
 !!! note "Once you have switched"
     This applies to the quiz after it has been imported into the Built for Shopify version.
@@ -9042,6 +9042,8 @@ An automatic popup opens the quiz on its own, a few seconds after the customer a
 
     Automatic popups are intrusive, which is why once per session is the default.
 
+    In the `💎Built for Shopify` version, a customer who has finished the quiz does not get the automatic popup again in that browser. This applies even when `Save quiz progress` is off, and when the quiz ends in a redirect.
+
 !!! note "Before you start"
 
     You need a quiz built in the RevenueHunt app, and access to your theme editor. Editing theme source code can break a storefront, so bring in a developer if a step is beyond you.
@@ -9179,7 +9181,7 @@ This article explains how to add a chat button that opens your quiz. It also cov
 1. **Copy your Quiz ID.** In the [Dashboard](/reference/dashboard/), click the `...` beside the quiz and copy the ID.
 2. **Go to `Online Store > Themes`, click `Customize`, then open `App embeds`.**
 3. **Turn on `Chat Button Quiz (Legacy)` and paste the Quiz ID into its settings.**
-    The plain `Chat Button Quiz` embed serves the Built for Shopify version. A legacy quiz opened through it reports that it does not exist.
+    The `Quiz Button` embed serves the Built for Shopify version. A legacy quiz opened through it reports that it does not exist.
 4. **Adjust the colors, greeting message and popup size.**
 5. **Click `Save`.**
 6. **Open your store and click the chat button.** The quiz should open in a popup.
@@ -9205,7 +9207,7 @@ Generate the chat button code from the [`Share`](/reference/quiz-builder/share-p
 This error means the button cannot find the quiz, either because it is unpublished or because the wrong embed is on.
 1. **Open the [Quiz Builder](/reference/quiz-builder/) and check the quiz is published**, with the top-right `Publish` button.
 2. **Copy the `Quiz ID` from [Quiz settings](/reference/quiz-builder/quiz-settings/#general).** The ID is case-sensitive.
-3. **Go to `Online Store > Themes > Customize > App embeds` and turn on `Chat Button Quiz (Legacy)`.** The plain `Chat Button Quiz` embed serves quizzes from the Built for Shopify version, so it cannot find a legacy quiz.
+3. **Go to `Online Store > Themes > Customize > App embeds` and turn on `Chat Button Quiz (Legacy)`.** The `Quiz Button` embed serves quizzes from the Built for Shopify version, so it cannot find a legacy quiz.
 4. **Paste the Quiz ID into the `Quiz ID` field.**
     ![Pasting the Quiz ID into the legacy chat button embed settings](/images/how_to_publish_shipifyV2_V1publisherrorchatv1.png)
 5. **Click `Save`, then reload the page.**

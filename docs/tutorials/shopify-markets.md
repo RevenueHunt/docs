@@ -301,8 +301,8 @@ description: "Assign RevenueHunt quizzes to Shopify Markets, customize by langua
     To change the format for a specific market:
 
     1. **Go to [`App settings`](/reference/app-settings/) and open the [`Shopify Markets`](/reference/app-settings/#shopify-markets) tab.**
-    2. **Click the `>` arrow on a market.** It expands to show a language dropdown and a `Currency` field.
-    3. **In the `Currency` field, enter the format you want.**
+    2. **Click the `>` arrow on a market.** It expands to show a language dropdown and a `Currency format` field.
+    3. **In the `Currency format` field, enter the format you want.**
 
         !!! example
 

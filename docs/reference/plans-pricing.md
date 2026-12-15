@@ -10,13 +10,13 @@ description: "RevenueHunt plans and pricing: response limits, billing period, in
 
     ![The Plans and pricing tab in App settings](/images/manual_shopifyv2_plans.png)
 
-    `Your current plan` - The plan you are on, its response allowance, and how many responses your quizzes collected in the last 30 days.
+    `Your current plan` - The plan you are on, its response allowance, and how many responses your quizzes collected in the last 30 days. A response is a quiz a customer takes, or a chat with your shopping assistant.
 
     `Manage v` - Opens the menu for cancelling your current plan.
 
     `Billing period` - Choose `Monthly` or `Annual (save 20%)`. If you are on an annual plan, this page shows your price as annual.
 
-    `Plan details` - Lists every plan with its `Monthly fee`, `Max. responses` and `Cost per response`. The plan you are on is marked `Current`.
+    `Plan details` - Lists every plan with its `Monthly fee`, `Responses / 30 days` and `Cost per response`. The plan you are on is marked `Current`.
 
     `Upgrade` - Moves you to that plan.
 

@@ -94,6 +94,8 @@ description: "Publish and share RevenueHunt quizzes to your Shopify store with t
 
         `Popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
 
+        `Popup close button color` - Adjust the color of the button that closes the popup.
+
         `Quiz ID (optional)` - Enter a quiz ID to show a specific quiz. Leave blank to load the default.
 
         `Manage app` - Opens the RevenueHunt dashboard with full settings and options.
@@ -132,6 +134,8 @@ description: "Publish and share RevenueHunt quizzes to your Shopify store with t
         `Mobile popup height (% of screen)` - The popup height on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)`.
 
         `Popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
+
+        `Popup close button color` - Adjust the color of the button that closes the popup.
 
         `Quiz ID (optional)` - Enter a quiz ID to show a specific quiz. Leave blank to load the default.
 
@@ -429,7 +433,7 @@ description: "Publish and share RevenueHunt quizzes to your Shopify store with t
 
         ![The automatic popup options](/images/manual_shopifyV2_quizbuilder_share_publish_automatic_options.png)
 
-        `Popup Delay (in seconds)` - Set up the number of seconds after which the quiz popup will be automatically displayed.
+        `Popup delay (in seconds)` - Set up the number of seconds after which the quiz popup will be automatically displayed.
 
         `Popup Width (% of screen)` - Controls the width of the quiz popup window as a percentage of the customer's screen width.
 
@@ -441,7 +445,9 @@ description: "Publish and share RevenueHunt quizzes to your Shopify store with t
 
         `Popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
 
-        `Trigger Popup on Exit Intent` - Show the automatic popup when the customer shows exit intent (moving cursor towards closing the tab/window).
+        `Popup close button color` - Adjust the color of the button that closes the popup.
+
+        `Trigger popup on exit intent` - Show the automatic popup when the customer shows exit intent (moving cursor towards closing the tab/window).
 
         `Quiz ID (optional)` - Enter a quiz ID to show a specific quiz. Leave blank to load the default.
 
@@ -471,7 +477,7 @@ description: "Publish and share RevenueHunt quizzes to your Shopify store with t
 
         ![The automatic popup options](/images/manual_shopifyV2_quizbuilder_share_publish_automatic_options.png)
 
-        `Popup Delay (in seconds)` - Set up the number of seconds after which the quiz popup will be automatically displayed.
+        `Popup delay (in seconds)` - Set up the number of seconds after which the quiz popup will be automatically displayed.
 
         `Popup Width (% of screen)` - Controls the width of the quiz popup window as a percentage of the customer's screen width.
 
@@ -483,7 +489,9 @@ description: "Publish and share RevenueHunt quizzes to your Shopify store with t
 
         `Popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
 
-        `Trigger Popup on Exit Intent` - Show the automatic popup when the customer shows exit intent (moving cursor towards closing the tab/window).
+        `Popup close button color` - Adjust the color of the button that closes the popup.
+
+        `Trigger popup on exit intent` - Show the automatic popup when the customer shows exit intent (moving cursor towards closing the tab/window).
 
         `Quiz ID (optional)` - Enter a quiz ID to show a specific quiz. Leave blank to load the default.
 
@@ -833,19 +841,19 @@ description: "Publish and share RevenueHunt quizzes to your Shopify store with t
 
     **On every page**{ #chat-on-every-page }
 
-    1. **To add a chat popup to your website, in Shopify, go to `Online Store > Theme` and click `Customize`.** Open `App Embeds` and toggle the button to activate the `Chat Button Quiz`.
+    1. **To add a chat popup to your website, in Shopify, go to `Online Store > Theme` and click `Customize`.** Open `App Embeds` and toggle the button to activate the `Quiz Button`.
 
-        ![The Chat Button Quiz app embed in the theme editor](/images/manual_shopifyV2_quizbuilder_share_publish_onlinestore_chat.png)
+        ![The Quiz Button app embed in the theme editor](/images/manual_shopifyV2_quizbuilder_share_publish_onlinestore_chat.png)
 
     2. **Adjust the chat button options:**
 
         ![The chat button options](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
 
-        `Chat Button Color` - Adjust the color of the chat button by selecting one from the tool or adding a #color.
+        `Quiz button color` - Adjust the color of the chat button by selecting one from the tool or adding a #color.
 
-        `Chat Icon Color` - Adjust the color of the chat icon by selecting one from the tool or adding a #color.
+        `Chat icon color` - Adjust the color of the chat icon by selecting one from the tool or adding a #color.
 
-        `Hide after quiz completion` - Hide the chat button after the customer reaches the results page. Toggle to activate.
+        `Hide after quiz completion` - Hide the chat button after the customer finishes the quiz. This includes a quiz that ends in a redirect, and a quiz with `Save quiz progress` off. Toggle to activate.
 
         `Show notification dot` - Show the small red notification dot on the chat icon. Toggle to activate.
 
@@ -859,7 +867,11 @@ description: "Publish and share RevenueHunt quizzes to your Shopify store with t
 
         `Mobile popup height (% of screen)` - The popup height on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)`.
 
-        `Popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
+        `Quiz button z-index` - Determines the stacking order of the chat button relative to other elements on the webpage.
+
+        `Quiz popup z-index` - Determines the stacking order of the quiz popup relative to other elements on the webpage.
+
+        `Popup close button color` - Adjust the color of the button that closes the popup.
 
         `Quiz ID (optional)` - Enter a quiz ID to show a specific quiz. Leave blank to load the default.
 
@@ -877,21 +889,21 @@ description: "Publish and share RevenueHunt quizzes to your Shopify store with t
     1. **In Shopify, go to `Online Store > Theme` and click `Customize`.**
     2. **From the `Home page` menu at the top, go to `Pages`.**
     3. **Open the page template you want to add the chat popup to, or create a new one.**
-    4. **Click `+ Add section`, then `Apps`.** From the list, pick the `Chat Button Quiz`.
+    4. **Click `+ Add section`, then `Apps`.** From the list, pick the `Quiz Button`.
 
-        ![Adding the Chat Button Quiz section to a page template](/images/manual_shopifyv2_pagelevel_chat_add.png)
+        ![Adding the Quiz Button section to a page template](/images/manual_shopifyv2_pagelevel_chat_add.png)
 
     5. **Adjust the chat button options:**
 
-        ![The Chat Button Quiz section added to a page template](/images/manual_shopifyv2_pagelevel_chat_added.png)
+        ![The Quiz Button section added to a page template](/images/manual_shopifyv2_pagelevel_chat_added.png)
 
         ![The chat button options](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
 
-        `Chat Button Color` - Adjust the color of the chat button by selecting one from the tool or adding a #color.
+        `Quiz button color` - Adjust the color of the chat button by selecting one from the tool or adding a #color.
 
-        `Chat Icon Color` - Adjust the color of the chat icon by selecting one from the tool or adding a #color.
+        `Chat icon color` - Adjust the color of the chat icon by selecting one from the tool or adding a #color.
 
-        `Hide after quiz completion` - Hide the chat button after the customer reaches the results page. Toggle to activate.
+        `Hide after quiz completion` - Hide the chat button after the customer finishes the quiz. This includes a quiz that ends in a redirect, and a quiz with `Save quiz progress` off. Toggle to activate.
 
         `Show notification dot` - Show the small red notification dot on the chat icon. Toggle to activate.
 

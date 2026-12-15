@@ -15,13 +15,17 @@ The app installs from a different place on each platform. Pick yours below.
 
     2. **Grant the permissions that connect the app to your store.**
 
-    3. **In your Shopify admin, go to `Apps` and open `RevenueHunt Product Quiz Maker`.**
+    3. **In your Shopify admin, go to `Apps` and open `RH: Product Quiz Builder`.**
 
     4. **Confirm the app access and permissions.**
 
     5. **Check that the app opens on its [Dashboard](/reference/dashboard/).** That is where your quizzes are listed.
 
     Work through the [Success Checklist](/reference/dashboard/#success-checklist) next, to build and publish your first quiz.
+
+    !!! info "If Shopify asks you to approve new permissions"
+
+        After an app update in December 2026, Shopify shows every store that has the app one approval screen. The app asks for three more permissions: online store pages, navigation and app proxy. Approve them to keep using the app. This applies to the legacy version too.
 
     !!! tip "Going back to the legacy version"
 
@@ -37,7 +41,7 @@ The app installs from a different place on each platform. Pick yours below.
 
     2. **Grant the permissions that connect the app to your store.**
 
-    3. **In your Shopify admin, go to `Apps` and open `RevenueHunt Product Quiz Maker`.**
+    3. **In your Shopify admin, go to `Apps` and open `RH: Product Quiz Builder`.**
 
     4. **Check that the app opens on its [Dashboard](/reference/dashboard/).** That is where your quizzes are listed.
 
@@ -55,7 +59,7 @@ The app installs from a different place on each platform. Pick yours below.
 
         Your progress is saved in both versions, and you can switch back whenever you want.
 
-        To bring a quiz you have already built across, use `Migrate from Legacy App` in the [New quiz](/reference/dashboard/#new-quiz) menu. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/).
+        To bring a quiz you have already built across, use `Migrate from legacy` in the [New quiz](/reference/dashboard/#new-quiz) menu. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/).
 
 === "WooCommerce"
 

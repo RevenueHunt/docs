@@ -103,13 +103,13 @@ The Built for Shopify version does not connect to ActiveCampaign directly yet. S
 
 !!! info
 
-    You do not need to rebuild anything from scratch: **you can import an existing Legacy quiz into the Built for Shopify app with the `Migrate from Legacy App` option**, which copies over your questions, choices, results pages, logic, and design. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/) for the steps and the few settings that need a manual follow-up. You can also switch between the Legacy and Built for Shopify versions at any time.
+    You do not need to rebuild anything from scratch: **you can import an existing Legacy quiz into the Built for Shopify app with the `Migrate from legacy` option**, which copies over your questions, choices, results pages, logic, and design. See [how to migrate a legacy quiz](/how-to-guides/migrate-shopify-legacy-quiz/) for the steps and the few settings that need a manual follow-up. You can also switch between the Legacy and Built for Shopify versions at any time.
 
 1. **Open the [Shopify App Store listing](https://apps.shopify.com/product-recommendation-quiz-revenuehunt) and click `Add app`.**
 
 2. **Grant the permissions that connect the app to your store.**
 
-3. **In your Shopify admin, go to `Apps` and open `RevenueHunt Product Quiz Maker`.**
+3. **In your Shopify admin, go to `Apps` and open `RH: Product Quiz Builder`.**
 
 4. **Select `Switch to Built for Shopify` in the Shopify side menu.**
 

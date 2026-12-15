@@ -29,6 +29,12 @@ The TikTok Pixel records what customers do in your quiz, so you can measure your
 
     4. **Once support confirms the connection, take the quiz and check the events reach TikTok Ads Manager.**
 
+    !!! info "Events need the customer's consent"
+
+        The quiz sends events to your TikTok Pixel only after the customer accepts marketing cookies. The customer must also allow the sale of their data, and a browser that sends a Global Privacy Control signal blocks the events.
+
+        Anything the customer did in the quiz before they consented is not sent later. Expect fewer events than quiz responses in markets where customers often decline cookies. Orders are still attributed to the quiz in the app's own analytics.
+
 === "Shopify (Legacy)"
 
     !!! note "Not part of this version"

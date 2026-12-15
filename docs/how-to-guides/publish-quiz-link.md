@@ -92,6 +92,7 @@ The menu item then opens the quiz over any page in your store.
         | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
         | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
         | `Popup z-index` | Which other elements the popup sits in front of |
+        | `Popup close button color` | The color of the button that closes the popup |
         | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
         | `Manage app` | Opens the RevenueHunt dashboard |
 
@@ -264,6 +265,7 @@ The menu item then opens the quiz over one page only. Any other page built on th
         | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
         | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
         | `Popup z-index` | Which other elements the popup sits in front of |
+        | `Popup close button color` | The color of the button that closes the popup |
         | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
         | `Manage app` | Opens the RevenueHunt dashboard |
 
@@ -424,6 +426,7 @@ The button sits on your home page. The app embed makes `#quiz` work across the s
         | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
         | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
         | `Popup z-index` | Which other elements the popup sits in front of |
+        | `Popup close button color` | The color of the button that closes the popup |
         | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
         | `Manage app` | Opens the RevenueHunt dashboard |
 
@@ -592,6 +595,7 @@ The button opens the quiz over one page only. Any other page built on the same t
         | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
         | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
         | `Popup z-index` | Which other elements the popup sits in front of |
+        | `Popup close button color` | The color of the button that closes the popup |
         | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
         | `Manage app` | Opens the RevenueHunt dashboard |
 

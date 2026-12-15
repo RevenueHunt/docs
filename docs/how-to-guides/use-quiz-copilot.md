@@ -46,19 +46,27 @@ description: "Learn how to use Quiz Copilot AI assistant to build and customize 
 
     To drop the current thread and start over, click `New conversation` in the top-right corner of the popup.
 
+    The app and the Quiz builder share one conversation. A thread you start on the Dashboard is still there when you open Quiz Copilot inside the Quiz builder.
+
     **How a request usually goes**
 
     Whatever you ask for, the exchange takes the same shape.
 
     1. **Describe what you want, in your own words.**
 
-    2. **Answer anything Quiz Copilot asks back.** It asks whenever a request could go more than one way.
+    2. **Answer anything Quiz Copilot asks back.** It asks whenever a request could go more than one way, and some questions come with choices to click.
 
-    3. **Review what it produced, then apply or reject the changes.**
+    3. **Review what it produced, then apply or reject the changes.** A reply that changes the quiz lists every change in one card.
 
     4. **Keep talking to it, or edit the quiz by hand.** Both work, and you can move between them.
 
     5. **Click the top-right `Save` button once the quiz is right.** The quiz then appears on your [Dashboard](/reference/dashboard/).
+
+    !!! info "If a message does not go through"
+
+        `Retry` appears when a message fails to send. Click it to send the same message again.
+
+        `Stop waiting` appears when a reply makes no progress for 60 seconds. Click it to end the wait, then send your request again.
 
     **What to ask for**
 
@@ -111,6 +119,12 @@ description: "Learn how to use Quiz Copilot AI assistant to build and customize 
         3. **Click the `Copy` icon.**
 
         4. **Paste the code into an HTML block in your Klaviyo email template.**
+
+    ??? example "Change the columns of a response export"
+
+        Ask it to rename, reorder or hide the columns of the CSV file with your quiz responses. It proposes the column changes for you to review.
+
+        Quiz Copilot can also start the export. It can start three exports per minute, and five in three hours, for one quiz. The `Export CSV` button has no such limit. See [How to Download Quiz Responses](/how-to-guides/download-quiz-responses/).
 
     ??? example "Translate a quiz"
 

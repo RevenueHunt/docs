@@ -47,7 +47,7 @@ This article explains how to read a single quiz response, and how to download al
     1. **Open the [Responses](/reference/quiz-builder/metrics/#responses) tab in your dashboard.** It holds the last 100 responses.
 
         ![Responses tab in the quiz builder](/images/manual_shopifyV2_quizbuilder_openresponses.png)
-    2. **Click `View` on a response to open it.** The left-hand menu lists them by date and time.
+    2. **Click `...` on a response, then click `View response`.** The list is ordered by date and time.
 
         ![The response list, ordered by date](/images/manual_shopifyV2_quizbuilder_responses.png)
 
@@ -104,14 +104,35 @@ This article explains how to read a single quiz response, and how to download al
     2. **Click `Export CSV`.**
 
         ![Response list with the Export CSV button](/images/manual_shopifyV2_quizbuilder_responses.png)
-    3. **Pick the email address to send the file to, in the popup that opens.**
+    3. **Pick the email address to send the file to, in the `Export CSV` popup that opens.**
 
         ![Choosing the email address for the CSV export](/images/manual_shopifyV2_quizbuilder_responses_exportCSV.png)
 
         !!! note "Security"
 
             For security reasons, exports can only be sent to your shop's contact email or pre-authorized email addresses. [Contact support](/how-to-guides/contact-customer-support/) to add additional authorized emails.
-    4. **Open the file from the email when it arrives.**
+    4. **Click `Customize columns` to change the columns of the file.** This step is optional.
+
+        ![The Customize columns list in the Export CSV popup](/images/manual_shopifyV2_quizbuilder_responses_exportCSV_customizecolumns.png)
+
+        - Type a new name in the `Column name` field to rename a column. Leave the field empty to use the default name.
+        - Drag a row to change the order of the columns.
+        - Click `Save columns` to keep your changes. They are saved to this quiz.
+        - Click `Reset to defaults` to undo every change.
+    5. **Click `Export CSV`.**
+    6. **Open the file from the email when it arrives.**
+
+    !!! info "What the file contains"
+
+        Each column is named after the heading of its question. The newest response is in the first row.
+
+        A file that is still over 10 MB after it is zipped does not arrive as an attachment. The email holds a download link, and the link works for 24 hours.
+
+    !!! warning "The layout of the file changed in December 2026"
+
+        The column names, the column order and the quote marks around values are different from earlier exports. If a spreadsheet or an automation reads the file, check it against a new export.
+
+        To keep the earlier column names, click `Use legacy column names` under `Customize columns`.
 
 
 === "Shopify (Legacy)"

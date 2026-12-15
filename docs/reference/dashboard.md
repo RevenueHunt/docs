@@ -17,7 +17,7 @@ The Dashboard lists every quiz you create.
 
     ![dashboard side menu](/images/manual_shopifyV2_sidemenu.png)
 
-    `RevenueHunt Product Quiz Maker` - The dashboard of the app where you can find all the quizzes created.
+    `RH: Product Quiz Builder` - The dashboard of the app where you can find all the quizzes created.
 
     `Publish` - Opens the [Publish](/reference/quiz-builder/share-publish/) instructions for how to add the quiz to the website.
 
@@ -134,7 +134,7 @@ The Dashboard lists every quiz you create.
 
     ![The analytics overview, collapsed](/images/manual_shopifyV2_topanalytics_folded.png)
 
-    `Skincare Quiz (Morning & Night)` - The default quiz for which the data is displayed. Click on the quiz name to switch to another quiz.
+    Quiz name - The quiz for which the data is displayed, the default quiz to begin with. Click on the quiz name to switch to another quiz.
 
     `Last 30 days` - The period for which the data is displayed. Click on the period to switch to another period.
 
@@ -144,9 +144,9 @@ The Dashboard lists every quiz you create.
 
     `Drop-off rate` - The percentage of responses that dropped off at each question.
 
-    `Number of orders` - The number of orders the current default quiz generated.
+    `Attributed orders` - The number of orders the current default quiz generated.
 
-    `Total orders value` - The total value of orders the current default quiz generated.
+    `Attributed revenue` - The total value of orders the current default quiz generated.
 
     `▼` - click to expand the analytics overview.
 
@@ -266,15 +266,15 @@ The Dashboard lists every quiz you create.
 
     ![The default quiz, with its response count and optimization score](/images/manual_shopifyV2_defaultquiz.png)
 
-    `4.5K Responses` - Shows the number of responses the current default quiz received.
+    `Responses` - Shows the number of responses the current default quiz received.
 
-    `6/9 Quiz optimizations` - Shows the quiz building progress based on the [Success checklist](#success-checklist).
+    `Quiz optimizations` - Shows the quiz building progress based on the [Success checklist](#success-checklist), for example `6/9`.
 
-    `Skincare Quiz (Morning & Night)` - Current quiz title.
+    Quiz title - The current title of the quiz.
 
-    `Last saved: 11 Dec 2025, 11:41 AM` - When the quiz was last saved.
+    `Last saved` - The date and time the quiz was last saved.
 
-    `🌎 United States, International, Spain` - Lists the markets this quiz is the default for.
+    `🌎` - Lists the markets this quiz is the default for.
 
     ![The quiz list with the market filter tabs](/images/manual_shopifyV2_allquizzes.png)
 
@@ -294,11 +294,11 @@ The Dashboard lists every quiz you create.
 
     - `Preview` - Opens the Quiz Preview for testing.
     - `How to publish` - Opens the [Publish](/reference/quiz-builder/share-publish/) instructions that explain how to put the quiz on the website.
-    - `Make default quiz` - Sets the quiz as default quiz and makes it the default quiz for the main shop market.
+    - `Make default` - Sets the quiz as default quiz and makes it the default quiz for the main shop market.
 
-        !!! info "Make default quiz"
+        !!! info "Make default"
 
-            After clicking the `Make default quiz` button, the `Set as default quiz` dialog appears. It names the quiz that is about to be replaced.
+            After clicking the `Make default` button, the `Set as default quiz` dialog appears. It names the quiz that is about to be replaced.
 
             ![The Set as default quiz confirmation dialog](/images/manual_shopifyV2_dashboard_setasdefaultquiz_dialog.png)
 
@@ -320,13 +320,15 @@ The Dashboard lists every quiz you create.
     - `Copy quiz ID: JZN98V` - Copies the current quiz ID to clipboard.
     - `Rename` - Lets you rename the current quiz.
     - `Duplicate` - Create a copy of this quiz on the dashboard.
-    - `Remove` - Deletes the current quiz.
+    - `Remove` - Deletes the current quiz. A dialog asks you to confirm first.
+
+        ![The Remove quiz confirmation dialog](/images/manual_shopifyV2_dashboard_removequiz_dialog.png)
 
     !!! warning "Remove default quiz"
 
         On the default quiz, the `Remove` option is disabled. This prevents you from removing the default quiz.
 
-        To delete it, first set another quiz as default with `...` > `Make default quiz`. The `Remove` option then becomes available.
+        To delete it, first set another quiz as default with `...` > `Make default`. The `Remove` option then becomes available.
 
     `Settings` - Opens the [Quiz settings](/reference/quiz-builder/quiz-settings/) menu.
 
@@ -756,7 +758,7 @@ The Dashboard lists every quiz you create.
 
         For how to export and import a quiz in JSON format, see [how to copy the quiz from one store to another](/how-to-guides/copy-the-quiz-from-one-store-to-another/).
 
-    `Migrate from Legacy App` - Opens a dialog listing all quizzes from your legacy RevenueHunt account. Select a quiz and click `Import Now` to copy it into the Built for Shopify app. Questions, results pages, logic, and design are migrated automatically. The imported quiz will appear in your dashboard with the suffix **(Imported from V1)**.
+    `Migrate from legacy` - Opens a dialog listing all quizzes from your legacy RevenueHunt account. Select a quiz and click `Import Now` to copy it into the Built for Shopify app. Questions, results pages, logic, and design are migrated automatically. The imported quiz will appear in your dashboard with the suffix **(Imported from V1)**.
 
     ![The dialog listing quizzes from the legacy app](/images/manual_shopifyV2_dashboard_createquiz_migratefromlegacyapp_dialog.png){width="500"}
 

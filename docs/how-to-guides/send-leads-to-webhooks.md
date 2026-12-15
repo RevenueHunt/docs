@@ -36,13 +36,13 @@ This article explains how to link your quiz to a custom webhook, so another syst
 
         !!! warning "Use a public address"
 
-            Webhooks to private or internal addresses, such as `localhost` or `192.168.x.x`, are blocked. The URL must be reachable from the internet.
+            The app refuses a private, internal or invalid address, such as `localhost` or `192.168.x.x`, when you save. It also checks the address before every send. The URL must be reachable from the internet.
 
-    5. **Configure the webhook**. Toggle the options to choose which quiz data to send. You can also add HTTP headers as key-value pairs.
+    5. **Configure the webhook**. Toggle the options to choose which quiz data to send. You can also add HTTP headers as key-value pairs. A custom `Host` header does not change where the webhook is sent.
 
     6. **Save your changes**. Click `Save`.
 
-    7. **Send a test webhook**. Click `Send Test` to trigger a sample payload, and check that your webhook receives it.
+    7. **Send a test webhook**. Click `Send Test` to trigger a sample payload, and check that your webhook receives it. If the test fails, the message shows the HTTP status your endpoint returned.
 
         ![how to webhook settings](/images/how_to_shopifyv2_webhooks_connection_successful.png)
 
@@ -51,6 +51,10 @@ This article explains how to link your quiz to a custom webhook, so another syst
         ![how to webhook settings](/images/how_to_shopifyv2_webhooks_test_connection_result_post.png)
 
     9. **(Optional) Add more webhooks**. Click `+ Add Webhook` again for each extra URL, and repeat these steps.
+
+    !!! info "What happens when a delivery fails"
+
+        If a delivery fails for a temporary reason, the app tries again, up to five attempts in total. A delivery that fails for a permanent reason gets one attempt.
 
 
 === "Shopify (Legacy)"

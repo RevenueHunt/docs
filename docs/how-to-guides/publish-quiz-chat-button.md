@@ -27,27 +27,29 @@ Unlike an [automatic popup](/how-to-guides/publish-quiz-automatic-popup/), it wa
 
     1. **In your Shopify admin, go to `Online Store > Themes` and click `Customize` on your live theme.**
 
-    2. **With the home page template open, click `Add section`, open the `Apps` tab, and add `Chat Button Quiz`.**
+    2. **With the home page template open, click `Add section`, open the `Apps` tab, and add `Quiz Button`.**
 
-        ![Adding the Chat Button Quiz section from the Apps tab](/images/manual_shopifyv2_pagelevel_chat_add.png)
+        ![Adding the Quiz Button section from the Apps tab](/images/manual_shopifyv2_pagelevel_chat_add.png)
 
     3. **Set up the button.**
 
-        ![The Chat Button Quiz settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
+        ![The Quiz Button settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
 
         | Setting | What it does |
         |---|---|
-        | `Chat button color` | The color of the button itself |
+        | `Quiz button color` | The color of the button itself |
         | `Chat icon color` | The color of the icon inside it |
         | `Chat position` | Which corner the button sits in |
-        | `Hide after quiz completion` | Takes the button away once the customer reaches the results page |
+        | `Hide after quiz completion` | Takes the button away once the customer has finished the quiz. This includes a quiz that ends in a redirect, and a quiz with `Save quiz progress` off |
         | `Show notification dot` | Puts a small red dot on the icon |
         | `Greeting message` | The line shown beside the icon. Leave it empty to hide it |
+        | `Quiz button z-index` | Which other elements the button sits in front of |
         | `Popup width (% of screen)` | How wide the quiz opens |
         | `Popup height (% of screen)` | How tall the quiz opens |
         | `Mobile popup width (% of screen)` | How wide the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
         | `Mobile popup height (% of screen)` | How tall the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
-        | `Popup z-index` | Which other elements the quiz sits in front of |
+        | `Quiz popup z-index` | Which other elements the quiz sits in front of |
+        | `Popup close button color` | The color of the button that closes the popup |
         | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
 
     4. **Click `Save`.**
@@ -76,7 +78,7 @@ Unlike an [automatic popup](/how-to-guides/publish-quiz-automatic-popup/), it wa
 
     3. **Turn on `Chat Button Quiz (Legacy)` and paste the Quiz ID into its settings.**
 
-        The plain `Chat Button Quiz` embed serves the Built for Shopify version. A legacy quiz opened through it reports that it does not exist.
+        The `Quiz Button` embed serves the Built for Shopify version. A legacy quiz opened through it reports that it does not exist.
 
     4. **Adjust the colors, greeting message and popup size.**
 
@@ -190,27 +192,29 @@ Unlike an [automatic popup](/how-to-guides/publish-quiz-automatic-popup/), it wa
 
     1. **In your Shopify admin, go to `Online Store > Themes` and click `Customize` on your live theme.**
 
-    2. **Open `App embeds` and turn on `Chat Button Quiz`.** Leave `Chat Button Quiz (Legacy)` off. That one serves quizzes from the legacy app.
+    2. **Open `App embeds` and turn on `Quiz Button`.** Leave `Chat Button Quiz (Legacy)` off. That one serves quizzes from the legacy app.
 
-        ![The App embeds list, with Chat Button Quiz turned on](/images/manual_shopifyV2_quizbuilder_share_publish_onlinestore_chat.png)
+        ![The App embeds list, with Quiz Button turned on](/images/manual_shopifyV2_quizbuilder_share_publish_onlinestore_chat.png)
 
     3. **Set up the button.**
 
-        ![The Chat Button Quiz settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
+        ![The Quiz Button settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
 
         | Setting | What it does |
         |---|---|
-        | `Chat button color` | The color of the button itself |
+        | `Quiz button color` | The color of the button itself |
         | `Chat icon color` | The color of the icon inside it |
         | `Chat position` | Which corner the button sits in |
-        | `Hide after quiz completion` | Takes the button away once the customer reaches the results page |
+        | `Hide after quiz completion` | Takes the button away once the customer has finished the quiz. This includes a quiz that ends in a redirect, and a quiz with `Save quiz progress` off |
         | `Show notification dot` | Puts a small red dot on the icon |
         | `Greeting message` | The line shown beside the icon. Leave it empty to hide it |
+        | `Quiz button z-index` | Which other elements the button sits in front of |
         | `Popup width (% of screen)` | How wide the quiz opens |
         | `Popup height (% of screen)` | How tall the quiz opens |
         | `Mobile popup width (% of screen)` | How wide the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
         | `Mobile popup height (% of screen)` | How tall the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
-        | `Popup z-index` | Which other elements the quiz sits in front of |
+        | `Quiz popup z-index` | Which other elements the quiz sits in front of |
+        | `Popup close button color` | The color of the button that closes the popup |
         | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
 
     4. **Click `Save`.**
@@ -331,29 +335,31 @@ Unlike an [automatic popup](/how-to-guides/publish-quiz-automatic-popup/), it wa
 
     2. **Open the page template menu and pick the template you want the button on, or create a new one.**
 
-    3. **Click `Add section`, open the `Apps` tab, and add `Chat Button Quiz`.**
+    3. **Click `Add section`, open the `Apps` tab, and add `Quiz Button`.**
 
-        ![Adding the Chat Button Quiz section from the Apps tab](/images/manual_shopifyv2_pagelevel_chat_add.png)
+        ![Adding the Quiz Button section from the Apps tab](/images/manual_shopifyv2_pagelevel_chat_add.png)
 
-        ![The Chat Button Quiz section added to a template](/images/manual_shopifyv2_pagelevel_chat_added.png)
+        ![The Quiz Button section added to a template](/images/manual_shopifyv2_pagelevel_chat_added.png)
 
     4. **Set up the button.**
 
-        ![The Chat Button Quiz settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
+        ![The Quiz Button settings panel](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
 
         | Setting | What it does |
         |---|---|
-        | `Chat button color` | The color of the button itself |
+        | `Quiz button color` | The color of the button itself |
         | `Chat icon color` | The color of the icon inside it |
         | `Chat position` | Which corner the button sits in |
-        | `Hide after quiz completion` | Takes the button away once the customer reaches the results page |
+        | `Hide after quiz completion` | Takes the button away once the customer has finished the quiz. This includes a quiz that ends in a redirect, and a quiz with `Save quiz progress` off |
         | `Show notification dot` | Puts a small red dot on the icon |
         | `Greeting message` | The line shown beside the icon. Leave it empty to hide it |
+        | `Quiz button z-index` | Which other elements the button sits in front of |
         | `Popup width (% of screen)` | How wide the quiz opens |
         | `Popup height (% of screen)` | How tall the quiz opens |
         | `Mobile popup width (% of screen)` | How wide the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
         | `Mobile popup height (% of screen)` | How tall the quiz opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
-        | `Popup z-index` | Which other elements the quiz sits in front of |
+        | `Quiz popup z-index` | Which other elements the quiz sits in front of |
+        | `Popup close button color` | The color of the button that closes the popup |
         | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
 
     5. **Click `Save`.** The button now shows on every page using this template.
@@ -466,9 +472,9 @@ Unlike an [automatic popup](/how-to-guides/publish-quiz-automatic-popup/), it wa
 
 === "Shopify"
 
-    A chat button opens your default quiz. To open another one, put its ID in the `Quiz ID (optional)` field of the `Chat Button Quiz` settings in the theme editor.
+    A chat button opens your default quiz. To open another one, put its ID in the `Quiz ID (optional)` field of the `Quiz Button` settings in the theme editor.
 
-    ![The Quiz ID field in the Chat Button Quiz settings](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
+    ![The Quiz ID field in the Quiz Button settings](/images/manual_shopifyV2_quizbuilder_share_publish_chat_options.png)
 
     !!! info "Finding the Quiz ID"
 
@@ -512,11 +518,11 @@ Unlike an [automatic popup](/how-to-guides/publish-quiz-automatic-popup/), it wa
 
     This error means the button is being served by the embed for the other version of the app.
 
-    1. **Go to `Online Store > Themes > Customize > App embeds` and check which chat embed is on.** For a quiz built here, `Chat Button Quiz` is the right one.
+    1. **Go to `Online Store > Themes > Customize > App embeds` and check which chat embed is on.** For a quiz built here, `Quiz Button` is the right one.
 
         ![The two chat button embeds in the App embeds list](/images/how_to_publish_shipifyV2_V1publisherrorchatpopup.png)
 
-    2. **Turn `Chat Button Quiz (Legacy)` off and turn `Chat Button Quiz` on.** The legacy embed serves quizzes from the legacy app, so it cannot find a quiz built in this version.
+    2. **Turn `Chat Button Quiz (Legacy)` off and turn `Quiz Button` on.** The legacy embed serves quizzes from the legacy app, so it cannot find a quiz built in this version.
 
     3. **Click `Save`, then reload your store.**
 
@@ -528,7 +534,7 @@ Unlike an [automatic popup](/how-to-guides/publish-quiz-automatic-popup/), it wa
 
     2. **Copy the `Quiz ID` from [Quiz settings](/reference/quiz-builder/quiz-settings/#general).** The ID is case-sensitive.
 
-    3. **Go to `Online Store > Themes > Customize > App embeds` and turn on `Chat Button Quiz (Legacy)`.** The plain `Chat Button Quiz` embed serves quizzes from the Built for Shopify version, so it cannot find a legacy quiz.
+    3. **Go to `Online Store > Themes > Customize > App embeds` and turn on `Chat Button Quiz (Legacy)`.** The `Quiz Button` embed serves quizzes from the Built for Shopify version, so it cannot find a legacy quiz.
 
     4. **Paste the Quiz ID into the `Quiz ID` field.**
 

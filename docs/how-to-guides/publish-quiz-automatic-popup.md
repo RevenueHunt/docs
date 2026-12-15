@@ -13,6 +13,8 @@ An automatic popup opens the quiz on its own, a few seconds after the customer a
 
     Automatic popups are intrusive, which is why once per session is the default.
 
+    In the `💎Built for Shopify` version, a customer who has finished the quiz does not get the automatic popup again in that browser. This applies even when `Save quiz progress` is off, and when the quiz ends in a redirect.
+
 !!! note "Before you start"
 
     You need a quiz built in the RevenueHunt app, and access to your theme editor. Editing theme source code can break a storefront, so bring in a developer if a step is beyond you.
@@ -31,9 +33,9 @@ An automatic popup opens the quiz on its own, a few seconds after the customer a
 
     1. **In your Shopify admin, go to `Online Store > Themes` and click `Customize` on your live theme.**
 
-    2. **With the home page template open, click `Add section`, open the `Apps` tab, and add `Auto Popup Quiz (Block)`.**
+    2. **With the home page template open, click `Add section`, open the `Apps` tab, and add `Auto Popup Quiz`.**
 
-        ![Adding the Auto Popup Quiz (Block) section from the Apps tab](/images/how_to_shopifyv2_publish_automatic_popup_on_specific_page_embed.png)
+        ![Adding the Auto Popup Quiz section from the Apps tab](/images/how_to_shopifyv2_publish_automatic_popup_on_specific_page_embed.png)
 
     3. **Set up the popup.**
 
@@ -41,13 +43,14 @@ An automatic popup opens the quiz on its own, a few seconds after the customer a
 
         | Setting | What it does |
         |---|---|
-        | `Popup Delay` | How many seconds to wait before the popup opens |
+        | `Popup delay (in seconds)` | How many seconds to wait before the popup opens |
         | `Popup width (% of screen)` and `Popup height (% of screen)` | The size of the popup, as a percentage of the screen |
         | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
         | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
         | `Popup z-index` | Which other elements the popup sits in front of |
+        | `Popup close button color` | The color of the button that closes the popup |
         | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
-        | `Trigger Popup on Exit Intent` | Opens the popup when the customer moves to leave the page |
+        | `Trigger popup on exit intent` | Opens the popup when the customer moves to leave the page |
 
     4. **Click `Save`.**
 
@@ -191,9 +194,9 @@ An automatic popup opens the quiz on its own, a few seconds after the customer a
 
     3. **Open the page template menu and click `+ Create a new template`.** Give it a name you will remember, such as `Automatic Quiz Popup`.
 
-    4. **In that template, click `Add section`, open the `Apps` tab, and add `Auto Popup Quiz (Block)`.**
+    4. **In that template, click `Add section`, open the `Apps` tab, and add `Auto Popup Quiz`.**
 
-        ![Adding the Auto Popup Quiz (Block) section from the Apps tab](/images/how_to_shopifyv2_publish_automatic_popup_on_specific_page_embed.png)
+        ![Adding the Auto Popup Quiz section from the Apps tab](/images/how_to_shopifyv2_publish_automatic_popup_on_specific_page_embed.png)
 
     5. **Set up the popup.**
 
@@ -201,13 +204,14 @@ An automatic popup opens the quiz on its own, a few seconds after the customer a
 
         | Setting | What it does |
         |---|---|
-        | `Popup Delay` | How many seconds to wait before the popup opens |
+        | `Popup delay (in seconds)` | How many seconds to wait before the popup opens |
         | `Popup width (% of screen)` and `Popup height (% of screen)` | The size of the popup, as a percentage of the screen |
         | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
         | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
         | `Popup z-index` | Which other elements the popup sits in front of |
+        | `Popup close button color` | The color of the button that closes the popup |
         | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
-        | `Trigger Popup on Exit Intent` | Opens the popup when the customer moves to leave the page |
+        | `Trigger popup on exit intent` | Opens the popup when the customer moves to leave the page |
 
     6. **Click `Save`.**
 
@@ -341,13 +345,14 @@ An automatic popup opens the quiz on its own, a few seconds after the customer a
 
         | Setting | What it does |
         |---|---|
-        | `Popup Delay` | How many seconds to wait before the popup opens |
+        | `Popup delay (in seconds)` | How many seconds to wait before the popup opens |
         | `Popup width (% of screen)` and `Popup height (% of screen)` | The size of the popup, as a percentage of the screen |
         | `Mobile popup width (% of screen)` | How wide the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup width (% of screen)` |
         | `Mobile popup height (% of screen)` | How tall the popup opens on screens 768px wide or less. `Same as desktop`, the default, uses `Popup height (% of screen)` |
         | `Popup z-index` | Which other elements the popup sits in front of |
+        | `Popup close button color` | The color of the button that closes the popup |
         | `Quiz ID (optional)` | The quiz to open. Leave it empty for your default quiz |
-        | `Trigger Popup on Exit Intent` | Opens the popup when the customer moves to leave the page |
+        | `Trigger popup on exit intent` | Opens the popup when the customer moves to leave the page |
 
     4. **Click `Save`.**
 
@@ -529,7 +534,7 @@ An automatic popup opens the quiz on its own, a few seconds after the customer a
 
         ![The App embeds list, with Automatic Popup Quiz turned on](/images/manual_shopifyV2_quizbuilder_share_publish_onlinestore_automatic.png)
 
-    3. **Turn `Trigger Popup on Exit Intent` on, and adjust the width and height if you need to.**
+    3. **Turn `Trigger popup on exit intent` on, and adjust the width and height if you need to.**
 
         ![The exit intent toggle in the automatic popup settings](/images/manual_shopifyV2_quizbuilder_share_publish_automatic_options.png)
 

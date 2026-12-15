@@ -228,6 +228,10 @@ description: "Configure RevenueHunt quiz settings for language, currency, transl
 
     `{{count}} in cart` - Default text on the product CTA button when a customer added something to the cart when checkout settings are set to "Add to Cart". | Results page
 
+    `Increase quantity` - Default text on the button that raises the quantity of a product. | Results page
+
+    `Decrease quantity` - Default text on the button that lowers the quantity of a product. | Results page
+
     !!! info
 
         The variable {{count}} will be replaced with the number of items in the cart.

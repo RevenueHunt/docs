@@ -51,6 +51,12 @@ The Meta Pixel records what customers do in your quiz, so you can measure your F
 
     9. **Review the custom events before you use them in an ad.** See [Review custom events](#review-custom-events).
 
+    !!! info "Events need the customer's consent"
+
+        The quiz sends events to your Meta Pixel only after the customer accepts marketing cookies. The customer must also allow the sale of their data, and a browser that sends a Global Privacy Control signal blocks the events.
+
+        Anything the customer did in the quiz before they consented is not sent later. Expect fewer events than quiz responses in markets where customers often decline cookies. Orders are still attributed to the quiz in the app's own analytics.
+
 === "Shopify (Legacy)"
 
     1. **Create a Meta Pixel, if you do not have one.** See the [Meta Pixel setup documentation](https://www.facebook.com/business/help/952192354843755?id=1205376682832142), then add it to your website.
