@@ -56,11 +56,17 @@ description: "Learn how to use Quiz Copilot AI assistant to build and customize 
 
     2. **Answer anything Quiz Copilot asks back.** It asks whenever a request could go more than one way, and some questions come with choices to click.
 
-    3. **Review what it produced, then apply or reject the changes.** A reply that changes the quiz lists every change in one card.
+    3. **Read the card.** A reply that changes the quiz lists every change in one card.
 
-    4. **Keep talking to it, or edit the quiz by hand.** Both work, and you can move between them.
+    4. **Click the quiz name on the card.** The quiz opens in the Quiz builder. Skip this step if the quiz is already open there.
 
-    5. **Click the top-right `Save` button once the quiz is right.** The quiz then appears on your [Dashboard](/reference/dashboard/).
+    5. **Click `Review` on the same card in the Quiz builder.** The card for a new quiz has no `Review` button, because the quiz is already saved. Skip to step 7.
+
+    6. **Click `Close`.** The changes are now in the Quiz builder, but they are not saved yet.
+
+    7. **Keep talking to it, or edit the quiz by hand.** Both work, and you can move between them.
+
+    8. **Click the top-right `Save` button once the quiz is right.** To drop the changes, click `Discard` instead.
 
     !!! info "If a message does not go through"
 
