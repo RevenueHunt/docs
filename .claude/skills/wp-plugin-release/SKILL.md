@@ -24,7 +24,7 @@ Merchant storefront → plugin enqueues <script async src="https://admin.revenue
                                               monolith/public/embed.js
 ```
 
-The plugins also handle OAuth token exchange with the monolith via REST API endpoints (`wc/v3/prq_set_token`, `prq/v1/settoken`), calling `https://api.revenuehunt.com`.
+The plugins also handle OAuth token exchange with the monolith via REST API endpoints (`wc/v3/prq_set_token`; plugins up to 3.0.0 also have `prq/v1/settoken`), calling `https://api.revenuehunt.com`.
 
 ## Git Repositories
 
