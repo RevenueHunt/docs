@@ -196,14 +196,14 @@ PROPER_PHRASES = [
     'Quiz Copilot', 'Meta Pixel', 'TikTok Pixel', 'Catalog Lookup Tag',
     'Storefront API', 'Content Dynamic Source', 'Information Recall',
     'Customer Tags', 'Shopify Customers', 'Success Checklist',
-    'Office 365', 'Google Workspace', 'Microsoft 365',
+    'Office 365', 'Google Workspace', 'Microsoft 365', 'Claude Code',
 ]
 
 PROPER = set("""shopify woocommerce magento bigcommerce standalone klaviyo mailchimp
 omnisend activecampaign hubspot zapier mailerlite revenuehunt stripe wordpress google meta
 tiktok facebook instagram gempages pagefly recharge handlebars github javascript
 markdown liquid copilot legacy i gdpr ccpa api apis crm crms smtp csv html css js json
-dawn horizon growave
+dawn horizon growave claude chatgpt
 url urls id ids seo bmi ui ux faq faqs pdf ai b2b b2c xml dns tls ssl ga4 ga sku
 skus cta ctas aov ltv roas dkim spf dmarc ip http https rss qr otp saas rtl""".split())
 
