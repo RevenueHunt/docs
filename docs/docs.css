@@ -137,3 +137,7 @@
 [data-md-color-scheme="slate"] .rh-stat-label {
   color: #aab2c0;
 }
+/* Brand colours for agent icons (connect-your-ai-agent.md) */
+.rh-icon-claude { color: #D97757; }
+.rh-icon-openai { color: #000000; }
+[data-md-color-scheme="slate"] .rh-icon-openai { color: #ffffff; }

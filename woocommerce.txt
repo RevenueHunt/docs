@@ -7043,10 +7043,10 @@ You can connect your own AI agent to RevenueHunt. Your agent can then read your 
 
 | Agent | How it connects |
 |---|---|
-| :simple-claude: Claude (claude.ai and the Claude apps) | Custom connector with the RevenueHunt address |
-| :simple-openai: ChatGPT | Custom MCP server with the RevenueHunt address |
-| :simple-claude: Claude Code | Connection prompt from the app, or the RevenueHunt address |
-| :simple-openai: Codex | Connection prompt from the app |
+| :simple-claude:{ .rh-icon-claude } Claude (claude.ai and the Claude apps) | Custom connector with the RevenueHunt address |
+| :brands-openai:{ .rh-icon-openai } ChatGPT | Custom MCP server with the RevenueHunt address |
+| :simple-claude:{ .rh-icon-claude } Claude Code | Connection prompt from the app, or the RevenueHunt address |
+| :brands-openai:{ .rh-icon-openai } Codex | Connection prompt from the app |
 | Cursor and other coding agents | Connection prompt from the app |
 
 The RevenueHunt address for agents is:
@@ -7085,7 +7085,7 @@ Skip this section if you use WooCommerce or Standalone, or if you already see th
 
 Use this path for Claude, ChatGPT and Claude Code. You add the RevenueHunt address once, then approve the connection inside the RevenueHunt app.
 
-### :simple-claude: Connect Claude
+### :simple-claude:{ .rh-icon-claude } Connect Claude
 
 1. **Open the connectors settings in Claude.**
 
@@ -7103,7 +7103,7 @@ Use this path for Claude, ChatGPT and Claude Code. You add the RevenueHunt addre
 
 Claude's own guide: [Get started with custom connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp).
 
-### :simple-openai: Connect ChatGPT
+### :brands-openai:{ .rh-icon-openai } Connect ChatGPT
 
 ChatGPT adds custom MCP servers in developer mode. See [the OpenAI developer mode guide](https://developers.openai.com/api/docs/guides/developer-mode).
 
@@ -7119,7 +7119,7 @@ ChatGPT adds custom MCP servers in developer mode. See [the OpenAI developer mod
 
 6. **Install the plugin and follow the steps in [Approve the connection](#approve-the-connection).**
 
-### :simple-claude: Connect Claude Code
+### :simple-claude:{ .rh-icon-claude } Connect Claude Code
 
 1. **Run this command in your terminal.**
 
