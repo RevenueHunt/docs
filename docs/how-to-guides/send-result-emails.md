@@ -106,7 +106,7 @@ Follow the instructions below to activate and edit the result emails the app sen
     7. **Edit Email Content**: set up the email your customer receives. Choose either the **Basic (text)** or the **Advanced (HTML)** format, and switch between them with `switch to advanced HTML message` or `switch to basic text message` in the `Email Text Message` field.
         - The **Basic text** template is the simpler one. Type what the customer should read into the `Email Text Message` field. Type `@` to pull in [recalled information](/how-to-guides/use-information-recalls/): the customer name, email, phone number, quiz name, their answers, the recommended products and more. It cannot show images or colors, but it has the best deliverability.
         ![how to send result emails basic template](/images/manual_quizbuilder_notifications_torespondent_active_basic.png)
-        - The **Advanced HTML** template takes HTML and [Handlebars helpers](https://github.com/helpers/handlebars-helpers) to edit. Personalize it with quiz metadata such as `{{first_name}}`, and use Handlebars to loop through the recommended products or change the content by quiz outcome. Email clients render HTML differently, so write your styles inline rather than as classes. JavaScript does not run in an email client, so leave it out. See [Editing email templates](#editing-email-templates).
+        - The **Advanced HTML** template takes HTML and Handlebars helpers to edit. Personalize it with quiz metadata such as `{{first_name}}`, and use Handlebars to loop through the recommended products or change the content by quiz outcome. Email clients render HTML differently, so write your styles inline rather than as classes. JavaScript does not run in an email client, so leave it out. See [Editing email templates](#editing-email-templates).
         ![how to send result emails html template](/images/manual_quizbuilder_notifications_torespondent_active_html.png)
     8. **Publish the changes**: click the top-right `Publish` button to update the preview and the live quiz.
 
@@ -137,7 +137,7 @@ Follow the instructions below to activate and edit the result emails the app sen
     7. **Edit Email Content**: set up the email your customer receives. Choose either the **Basic (text)** or the **Advanced (HTML)** format, and switch between them with `switch to advanced HTML message` or `switch to basic text message` in the `Email Text Message` field.
         - The **Basic text** template is the simpler one. Type what the customer should read into the `Email Text Message` field. Type `@` to pull in [recalled information](/how-to-guides/use-information-recalls/): the customer name, email, phone number, quiz name, their answers, the recommended products and more. It cannot show images or colors, but it has the best deliverability.
         ![how to send result emails basic template](/images/manual_quizbuilder_notifications_torespondent_active_basic.png)
-        - The **Advanced HTML** template takes HTML and [Handlebars helpers](https://github.com/helpers/handlebars-helpers) to edit. Personalize it with quiz metadata such as `{{first_name}}`, and use Handlebars to loop through the recommended products or change the content by quiz outcome. Email clients render HTML differently, so write your styles inline rather than as classes. JavaScript does not run in an email client, so leave it out. See [Editing email templates](#editing-email-templates).
+        - The **Advanced HTML** template takes HTML and Handlebars helpers to edit. Personalize it with quiz metadata such as `{{first_name}}`, and use Handlebars to loop through the recommended products or change the content by quiz outcome. Email clients render HTML differently, so write your styles inline rather than as classes. JavaScript does not run in an email client, so leave it out. See [Editing email templates](#editing-email-templates).
         ![how to send result emails html template](/images/manual_quizbuilder_notifications_torespondent_active_html.png)
     8. **Publish the changes**: click the top-right `Publish` button to update the preview and the live quiz.
 
@@ -168,7 +168,7 @@ Follow the instructions below to activate and edit the result emails the app sen
     7. **Edit Email Content**: set up the email your customer receives. Choose either the **Basic (text)** or the **Advanced (HTML)** format, and switch between them with `switch to advanced HTML message` or `switch to basic text message` in the `Email Text Message` field.
         - The **Basic text** template is the simpler one. Type what the customer should read into the `Email Text Message` field. Type `@` to pull in [recalled information](/how-to-guides/use-information-recalls/): the customer name, email, phone number, quiz name, their answers, the recommended products and more. It cannot show images or colors, but it has the best deliverability.
         ![how to send result emails basic template](/images/manual_quizbuilder_notifications_torespondent_active_basic.png)
-        - The **Advanced HTML** template takes HTML and [Handlebars helpers](https://github.com/helpers/handlebars-helpers) to edit. Personalize it with quiz metadata such as `{{first_name}}`, and use Handlebars to loop through the recommended products or change the content by quiz outcome. Email clients render HTML differently, so write your styles inline rather than as classes. JavaScript does not run in an email client, so leave it out. See [Editing email templates](#editing-email-templates).
+        - The **Advanced HTML** template takes HTML and Handlebars helpers to edit. Personalize it with quiz metadata such as `{{first_name}}`, and use Handlebars to loop through the recommended products or change the content by quiz outcome. Email clients render HTML differently, so write your styles inline rather than as classes. JavaScript does not run in an email client, so leave it out. See [Editing email templates](#editing-email-templates).
         ![how to send result emails html template](/images/manual_quizbuilder_notifications_torespondent_active_html.png)
     8. **Publish the changes**: click the top-right `Publish` button to update the preview and the live quiz.
 
@@ -199,7 +199,7 @@ Follow the instructions below to activate and edit the result emails the app sen
     7. **Edit Email Content**: set up the email your customer receives. Choose either the **Basic (text)** or the **Advanced (HTML)** format, and switch between them with `switch to advanced HTML message` or `switch to basic text message` in the `Email Text Message` field.
         - The **Basic text** template is the simpler one. Type what the customer should read into the `Email Text Message` field. Type `@` to pull in [recalled information](/how-to-guides/use-information-recalls/): the customer name, email, phone number, quiz name, their answers, the recommended products and more. It cannot show images or colors, but it has the best deliverability.
         ![how to send result emails basic template](/images/manual_quizbuilder_notifications_torespondent_active_basic.png)
-        - The **Advanced HTML** template takes HTML and [Handlebars helpers](https://github.com/helpers/handlebars-helpers) to edit. Personalize it with quiz metadata such as `{{first_name}}`, and use Handlebars to loop through the recommended products or change the content by quiz outcome. Email clients render HTML differently, so write your styles inline rather than as classes. JavaScript does not run in an email client, so leave it out. See [Editing email templates](#editing-email-templates).
+        - The **Advanced HTML** template takes HTML and Handlebars helpers to edit. Personalize it with quiz metadata such as `{{first_name}}`, and use Handlebars to loop through the recommended products or change the content by quiz outcome. Email clients render HTML differently, so write your styles inline rather than as classes. JavaScript does not run in an email client, so leave it out. See [Editing email templates](#editing-email-templates).
         ![how to send result emails html template](/images/manual_quizbuilder_notifications_torespondent_active_html.png)
     8. **Publish the changes**: click the top-right `Publish` button to update the preview and the live quiz.
 
@@ -230,7 +230,7 @@ Follow the instructions below to activate and edit the result emails the app sen
     7. **Edit Email Content**: set up the email your customer receives. Choose either the **Basic (text)** or the **Advanced (HTML)** format, and switch between them with `switch to advanced HTML message` or `switch to basic text message` in the `Email Text Message` field.
         - The **Basic text** template is the simpler one. Type what the customer should read into the `Email Text Message` field. Type `@` to pull in [recalled information](/how-to-guides/use-information-recalls/): the customer name, email, phone number, quiz name, their answers, the recommended products and more. It cannot show images or colors, but it has the best deliverability.
         ![how to send result emails basic template](/images/manual_quizbuilder_notifications_torespondent_active_basic.png)
-        - The **Advanced HTML** template takes HTML and [Handlebars helpers](https://github.com/helpers/handlebars-helpers) to edit. Personalize it with quiz metadata such as `{{first_name}}`, and use Handlebars to loop through the recommended products or change the content by quiz outcome. Email clients render HTML differently, so write your styles inline rather than as classes. JavaScript does not run in an email client, so leave it out. See [Editing email templates](#editing-email-templates).
+        - The **Advanced HTML** template takes HTML and Handlebars helpers to edit. Personalize it with quiz metadata such as `{{first_name}}`, and use Handlebars to loop through the recommended products or change the content by quiz outcome. Email clients render HTML differently, so write your styles inline rather than as classes. JavaScript does not run in an email client, so leave it out. See [Editing email templates](#editing-email-templates).
         ![how to send result emails html template](/images/manual_quizbuilder_notifications_torespondent_active_html.png)
     8. **Publish the changes**: click the top-right `Publish` button to update the preview and the live quiz.
 
@@ -640,9 +640,9 @@ The app can email you every time someone completes the quiz or goes through to t
     For more detailed guidance on using handlebars in your HTML email templates, refer to the following resources:
 
     - Handlebars Built-in Helpers: [Handlebars Built-in Helpers](https://handlebarsjs.com/guide/builtin-helpers.html)
-    - GitHub Handlebars Helpers: [Handlebars Helpers on GitHub](https://github.com/helpers/handlebars-helpers)
+    - Extra helpers: email templates support only these helpers on top of the built-in ones: `add` `and` `capitalize` `chop` `compare` `contains` `eachIndex` `ellipsis` `eq` `first` `forEach` `gt` `ifOdd` `inArray` `is` `length` `lt` `markdown` `not` `replace` `round` `sanitize` `split` `startsWith` `toFixed` `truncate` `year`.
 
-    The format for helpers in Notifications might slightly differ from those on GitHub. For instance, to truncate a product name to 7 characters, you should write:
+    For instance, to truncate a product name to 7 characters, you should write:
 
     ```handlebars
     {{truncate product.name 7}}
@@ -775,9 +775,9 @@ The app can email you every time someone completes the quiz or goes through to t
     For more detailed guidance on using handlebars in your HTML email templates, refer to the following resources:
 
     - Handlebars Built-in Helpers: [Handlebars Built-in Helpers](https://handlebarsjs.com/guide/builtin-helpers.html)
-    - GitHub Handlebars Helpers: [Handlebars Helpers on GitHub](https://github.com/helpers/handlebars-helpers)
+    - Extra helpers: email templates support only these helpers on top of the built-in ones: `add` `and` `capitalize` `chop` `compare` `contains` `eachIndex` `ellipsis` `eq` `first` `forEach` `gt` `ifOdd` `inArray` `is` `length` `lt` `markdown` `not` `replace` `round` `sanitize` `split` `startsWith` `toFixed` `truncate` `year`.
 
-    The format for helpers in Notifications might slightly differ from those on GitHub. For instance, to truncate a product name to 7 characters, you should write:
+    For instance, to truncate a product name to 7 characters, you should write:
 
     ```handlebars
     {{truncate product.name 7}}
@@ -909,9 +909,9 @@ The app can email you every time someone completes the quiz or goes through to t
     For more detailed guidance on using handlebars in your HTML email templates, refer to the following resources:
 
     - Handlebars Built-in Helpers: [Handlebars Built-in Helpers](https://handlebarsjs.com/guide/builtin-helpers.html)
-    - GitHub Handlebars Helpers: [Handlebars Helpers on GitHub](https://github.com/helpers/handlebars-helpers)
+    - Extra helpers: email templates support only these helpers on top of the built-in ones: `add` `and` `capitalize` `chop` `compare` `contains` `eachIndex` `ellipsis` `eq` `first` `forEach` `gt` `ifOdd` `inArray` `is` `length` `lt` `markdown` `not` `replace` `round` `sanitize` `split` `startsWith` `toFixed` `truncate` `year`.
 
-    The format for helpers in Notifications might slightly differ from those on GitHub. For instance, to truncate a product name to 7 characters, you should write:
+    For instance, to truncate a product name to 7 characters, you should write:
 
     ```handlebars
     {{truncate product.name 7}}
@@ -1044,9 +1044,9 @@ The app can email you every time someone completes the quiz or goes through to t
     For more detailed guidance on using handlebars in your HTML email templates, refer to the following resources:
 
     - Handlebars Built-in Helpers: [Handlebars Built-in Helpers](https://handlebarsjs.com/guide/builtin-helpers.html)
-    - GitHub Handlebars Helpers: [Handlebars Helpers on GitHub](https://github.com/helpers/handlebars-helpers)
+    - Extra helpers: email templates support only these helpers on top of the built-in ones: `add` `and` `capitalize` `chop` `compare` `contains` `eachIndex` `ellipsis` `eq` `first` `forEach` `gt` `ifOdd` `inArray` `is` `length` `lt` `markdown` `not` `replace` `round` `sanitize` `split` `startsWith` `toFixed` `truncate` `year`.
 
-    The format for helpers in Notifications might slightly differ from those on GitHub. For instance, to truncate a product name to 7 characters, you should write:
+    For instance, to truncate a product name to 7 characters, you should write:
 
     ```handlebars
     {{truncate product.name 7}}
@@ -1179,9 +1179,9 @@ The app can email you every time someone completes the quiz or goes through to t
     For more detailed guidance on using handlebars in your HTML email templates, refer to the following resources:
 
     - Handlebars Built-in Helpers: [Handlebars Built-in Helpers](https://handlebarsjs.com/guide/builtin-helpers.html)
-    - GitHub Handlebars Helpers: [Handlebars Helpers on GitHub](https://github.com/helpers/handlebars-helpers)
+    - Extra helpers: email templates support only these helpers on top of the built-in ones: `add` `and` `capitalize` `chop` `compare` `contains` `eachIndex` `ellipsis` `eq` `first` `forEach` `gt` `ifOdd` `inArray` `is` `length` `lt` `markdown` `not` `replace` `round` `sanitize` `split` `startsWith` `toFixed` `truncate` `year`.
 
-    The format for helpers in Notifications might slightly differ from those on GitHub. For instance, to truncate a product name to 7 characters, you should write:
+    For instance, to truncate a product name to 7 characters, you should write:
 
     ```handlebars
     {{truncate product.name 7}}
