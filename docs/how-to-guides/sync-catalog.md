@@ -201,6 +201,7 @@ description: "Learn how to import and sync your product catalog with RevenueHunt
 
     - **Nothing showing up, or product counts still at zero?** The first sync may still be running, or it may have stopped early. Check the sync status before anything else.
     - **Still missing after the expected sync time?** [Contact the support team](/how-to-guides/contact-customer-support/). The team can run a full sync of your shop by hand.
+    - **An error with status 401 or 403?** See [The app gets a 401 error](/how-to-guides/troubleshooting-product-recommendation-quiz-app-issues-for-wordpress-woocommerce/#the-app-gets-a-401-error) or [The app gets a 403 error](/how-to-guides/troubleshooting-product-recommendation-quiz-app-issues-for-wordpress-woocommerce/#the-app-gets-a-403-error).
 
 === "Magento"
 

@@ -7,9 +7,82 @@ description: "Comprehensive troubleshooting guide for RevenueHunt quiz app issue
 
 WordPress and WooCommerce stores are heavily customized, so another plugin or a server setting can stop the app from reaching your store. This page lists the errors that come up most often, and what fixes each one.
 
-!!! warning "Allow the app through your firewall"
+Start with the number in the error message. A `401` and a `403` have different causes, and the fix for one does not solve the other. The new admin describes the cause in words, so follow the instructions in the message.
 
-    Add the IP address `3.14.55.225` to the allowlist in your store settings, so the app and your store can talk without interruption.
+## The app gets a 401 error
+
+!!! example "Error messages"
+
+    We tried connecting to your WooCommerce API to sync the "products", but got a status 401
+
+    Sorry, you cannot list resources.
+
+    The following status was returned: 401
+
+The app uses a WooCommerce API key to access your store. A `401` usually means that this key was deleted or no longer works. Adding an IP address to an allowlist does not fix it. Authorize the app again, so that it gets a new key.
+
+1. **Log in to WordPress as an administrator.** Use your live site, not a staging copy. Other roles, such as `Shop manager`, cannot reconnect the app.
+
+2. **Copy this address into a text editor.**
+
+    ```
+    https://yourstore.com/wc-auth/v1/authorize/?app_name=Product%20Recommendation%20Quiz&scope=read_write&user_id=yourstore.com&return_url=https%3A%2F%2Fyourstore.com%2Fwp-admin%2Fadmin.php%3Fpage%3Dprqfw&callback_url=https%3A%2F%2Fapi.revenuehunt.com%2Fapi%2Fv1%2Fwoocommerce%2Fcreate%3Fprq_v2%3D1
+    ```
+
+3. **Replace `yourstore.com` with your domain in all three places.** Your domain is the part between `https://` and `/wp-admin` when you are in your WordPress admin. Keep the `www.` if your browser shows it.
+
+4. **Open the edited address in the same browser.** WooCommerce asks you to share credentials with `api.revenuehunt.com`.
+
+5. **Click `Approve` once.** The app can take up to a minute to open. If you see an error, wait a minute and open the address again.
+
+6. **Run a manual sync.** See [How to Import Your Catalog](/how-to-guides/sync-catalog/). In the new admin, click `Sync now` in `Settings > Catalog`.
+
+!!! info "Your quizzes stay the same"
+
+    The new key connects to your existing account. Your quizzes and their settings do not change.
+
+!!! info "Where to find the key"
+
+    WooCommerce lists its keys in `WooCommerce > Settings > Advanced > REST API`. The description of the app's key starts with `Product Recommendation Quiz`. If a key is there and you still get a `401`, follow the same steps to give the app a new one.
+
+    If the error comes back with the new key, work through [The app cannot reach your store](#the-app-cannot-reach-your-store).
+
+## The app gets a 403 error
+
+!!! example "Error messages"
+
+    We tried connecting to your WooCommerce API to sync the "products", but got a status 403
+
+    The following status was returned: 403
+
+    A firewall or security service in front of your store (such as Cloudflare or a security plugin) is blocking RevenueHunt.
+
+Something in front of your store refuses the app's requests. It can be Cloudflare, a security plugin or your hosting provider. The app connects from the IP address `3.14.55.225`.
+
+1. **If you use Cloudflare, search for `3.14.55.225` in `Security > Analytics > Events`.** The list shows whether Cloudflare blocked the app.
+
+2. **If Cloudflare blocked the app, add an IP access rule for `3.14.55.225` with the action `Allow`.** You find these rules in `Security > Security rules > Create rule`. See [Create an IP access rule](https://developers.cloudflare.com/waf/tools/ip-access-rules/create/).
+
+3. **If you use a WordPress security plugin, add `3.14.55.225` to its allowlist.** The log of the plugin shows whether it blocked the app.
+
+4. **If the error stays, send this message to your hosting provider.**
+
+    ```
+    Requests from 3.14.55.225 to our store get a 403 error.
+    Please check what blocks them, for example ModSecurity.
+    Please allow GET, POST, PUT and DELETE requests
+    from this address to:
+    /wp-json/wc/v3/
+    /wp-json/prq/v3/
+    ```
+
+5. **Run a manual sync.** See [How to Import Your Catalog](/how-to-guides/sync-catalog/). In the new admin, click `Sync now` in `Settings > Catalog`.
+
+6. **In the new admin, open the `Storefront` page.** If a published quiz is missing from your store, the app tries to send it again. If you see a warning, follow its instructions.
+
+!!! info "Products sync, but the quiz does not reach your store"
+
+    The new admin sends each published quiz to your store as HTML code. A security filter can accept the product sync and still block the quiz. Tell your hosting provider when you published the quiz, so that they can find the request in their log.
 
 ## The app cannot reach your store
 
@@ -21,8 +94,6 @@ WordPress and WooCommerce stores are heavily customized, so another plugin or a 
 
     We tried fetching the product varaitions via the WooCommerce API, but was unsuccessful.
 
-    We tried connecting to your WooCommerce API to sync the “products, but got a status 403.
-
 Work through these in order.
 
 1. **Outdated WooCommerce.** The store needs a version later than WooCommerce 3.5.
@@ -31,7 +102,7 @@ Work through these in order.
 4. **Site not publicly reachable.** Remove password protection, and any coming soon plugin that blocks public access.
 5. **Caching plugin.** Disable your caching plugins one at a time to find the one at fault.
 6. **Server configuration.** If nothing above helps, your server may be stripping the `Authorization` header.
-7. **Security settings.** Check your store and hosting security settings for a rule that conflicts with the app.
+7. **Security settings.** Check your store and hosting security settings for a rule that conflicts with the app. Allow the IP address `3.14.55.225`.
 8. **Another plugin.** Deactivate the other plugins temporarily, then try granting access again.
 9. **Cloudflare cache.** Exclude the WooCommerce API endpoint `/wp-json/wc/v3/` from the cache, or switch on the Cloudflare developer mode to bypass it temporarily. See the [Cloudflare cache documentation](https://developers.cloudflare.com/cache/).
 
