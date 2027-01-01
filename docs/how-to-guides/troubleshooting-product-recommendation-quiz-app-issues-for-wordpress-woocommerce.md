@@ -80,6 +80,13 @@ Something in front of your store refuses the app's requests. It can be Cloudflar
 
 6. **In the new admin, open the `Storefront` page.** If a published quiz is missing from your store, the app tries to send it again. If you see a warning, follow its instructions.
 
+!!! info "You do not see IP access rules in Cloudflare"
+
+    Cloudflare shows this option only if your site already has an IP access rule. Without it, look at the `Service` field of the blocked request in `Security > Analytics > Events`.
+
+    - **`Bot Fight Mode`:** turn it off in `Security > Settings`. A custom rule cannot skip it. Turning it off removes this protection from your whole site.
+    - **Any other service:** add a custom rule for `3.14.55.225` with the action `Skip`. See [Configure a rule with the Skip action](https://developers.cloudflare.com/waf/custom-rules/skip/).
+
 !!! info "Products sync, but the quiz does not reach your store"
 
     The new admin sends each published quiz to your store as HTML code. A security filter can accept the product sync and still block the quiz. Tell your hosting provider when you published the quiz, so that they can find the request in their log.
